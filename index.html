@@ -1,0 +1,4201 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Immobilier sur Cour - Agence immobilière premium à Saint-Étienne. Vente de biens immobiliers d'exception avec accompagnement personnalisé, transparence et excellence du service.">
+    <meta name="keywords" content="immobilier, Saint-Étienne, achat, vente, agence immobilière, appartement, maison, investissement immobilier">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="Immobilier sur Cour | Agence Immobilière Premium Saint-Étienne">
+    <meta property="og:description" content="Votre partenaire de confiance pour vos projets immobiliers à Saint-Étienne. Expertise, transparence et excellence.">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="fr_FR">
+    <title>Immobilier sur Cour | Agence Immobilière Premium Saint-Étienne</title>
+    <link rel="preconnect" href="https://api.fontsource.org">
+    <link rel="stylesheet" href="https://cdn.fontsource.org/css/playfair-display/400-500-600-700.css" crossorigin>
+    <link rel="stylesheet" href="https://cdn.fontsource.org/css/inter/300-400-500-600-700.css" crossorigin>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "RealEstateAgent",
+        "name": "Immobilier sur Cour",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "19 Cours Fauriel",
+            "addressLocality": "Saint-Étienne",
+            "postalCode": "42100",
+            "addressCountry": "FR"
+        },
+        "telephone": "+33622031872",
+        "url": "https://immobiliersurcour.fr",
+        "priceRange": "€€€",
+        "areaServed": "Saint-Étienne et agglomération"
+    }
+    </script>
+    <style>
+        :root {
+            --navy: #0A192F;
+            --navy-light: #112240;
+            --navy-lighter: #1A2F4A;
+            --gold: #C5A059;
+            --gold-light: #D4B76A;
+            --gold-dark: #B8933F;
+            --white: #F8F9FA;
+            --white-pure: #FFFFFF;
+            --gray-100: #F1F3F5;
+            --gray-200: #E9ECEF;
+            --gray-300: #DEE2E6;
+            --gray-400: #CED4DA;
+            --gray-500: #ADB5BD;
+            --gray-600: #868E96;
+            --gray-700: #495057;
+            --gray-800: #343A40;
+            --gray-900: #212529;
+            --shadow-sm: 0 1px 3px rgba(10,25,47,0.08);
+            --shadow-md: 0 4px 12px rgba(10,25,47,0.1);
+            --shadow-lg: 0 8px 30px rgba(10,25,47,0.12);
+            --shadow-xl: 0 20px 60px rgba(10,25,47,0.15);
+            --shadow-gold: 0 4px 20px rgba(197,160,89,0.3);
+            --transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+            --transition-fast: all 0.2s ease;
+            --transition-slow: all 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+            --radius-sm: 4px;
+            --radius-md: 8px;
+            --radius-lg: 16px;
+            --radius-xl: 24px;
+        }
+
+        *, *::before, *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background-color: var(--white);
+            color: var(--gray-800);
+            line-height: 1.7;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        /* ============ SCROLLBAR ============ */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: var(--navy); }
+        ::-webkit-scrollbar-thumb { background: var(--gold); border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: var(--gold-light); }
+
+        /* ============ TYPOGRAPHY ============ */
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-weight: 600;
+            line-height: 1.2;
+            color: var(--navy);
+        }
+
+        .section-label {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-family: 'Inter', sans-serif;
+            font-size: 0.75rem;
+            font-weight: 600;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: 16px;
+        }
+
+        .section-label::before {
+            content: '';
+            width: 32px;
+            height: 1.5px;
+            background: var(--gold);
+        }
+
+        .section-title {
+            font-size: clamp(2rem, 4vw, 3.2rem);
+            margin-bottom: 20px;
+            color: var(--navy);
+        }
+
+        .section-subtitle {
+            font-size: 1.05rem;
+            color: var(--gray-600);
+            max-width: 640px;
+            line-height: 1.8;
+            font-weight: 400;
+        }
+
+        /* ============ BUTTONS ============ */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 14px 32px;
+            font-family: 'Inter', sans-serif;
+            font-size: 0.85rem;
+            font-weight: 600;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            text-decoration: none;
+            border: none;
+            border-radius: var(--radius-sm);
+            cursor: pointer;
+            transition: var(--transition);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .btn::after {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 0;
+            height: 0;
+            background: rgba(255,255,255,0.15);
+            border-radius: 50%;
+            transform: translate(-50%, -50%);
+            transition: width 0.6s, height 0.6s;
+        }
+
+        .btn:active::after {
+            width: 300px;
+            height: 300px;
+        }
+
+        .btn-primary {
+            background: var(--gold);
+            color: var(--navy);
+        }
+
+        .btn-primary:hover {
+            background: var(--gold-light);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-gold);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: var(--white-pure);
+            border: 1.5px solid rgba(255,255,255,0.4);
+        }
+
+        .btn-secondary:hover {
+            border-color: var(--gold);
+            color: var(--gold);
+            background: rgba(197,160,89,0.08);
+        }
+
+        .btn-outline {
+            background: transparent;
+            color: var(--navy);
+            border: 1.5px solid var(--navy);
+        }
+
+        .btn-outline:hover {
+            background: var(--navy);
+            color: var(--white-pure);
+        }
+
+        .btn-gold-outline {
+            background: transparent;
+            color: var(--gold);
+            border: 1.5px solid var(--gold);
+        }
+
+        .btn-gold-outline:hover {
+            background: var(--gold);
+            color: var(--navy);
+        }
+
+        .btn-dark {
+            background: var(--navy);
+            color: var(--white-pure);
+        }
+
+        .btn-dark:hover {
+            background: var(--navy-light);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .btn-sm {
+            padding: 10px 22px;
+            font-size: 0.8rem;
+        }
+
+        .btn-lg {
+            padding: 18px 40px;
+            font-size: 0.9rem;
+        }
+
+        /* ============ NAVIGATION ============ */
+        .nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            padding: 20px 0;
+            transition: var(--transition);
+        }
+
+        .nav.scrolled {
+            background: rgba(10,25,47,0.97);
+            backdrop-filter: blur(20px);
+            padding: 12px 0;
+            box-shadow: 0 4px 30px rgba(0,0,0,0.2);
+        }
+
+        .nav-container {
+            max-width: 1320px;
+            margin: 0 auto;
+            padding: 0 32px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .nav-logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+            z-index: 1001;
+        }
+
+        .nav-logo-icon {
+            width: 42px;
+            height: 42px;
+            background: var(--gold);
+            border-radius: var(--radius-sm);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Playfair Display', serif;
+            font-weight: 700;
+            font-size: 1.2rem;
+            color: var(--navy);
+        }
+
+        .nav-logo-text {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .nav-logo-name {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.15rem;
+            font-weight: 700;
+            color: var(--white-pure);
+            line-height: 1.2;
+        }
+
+        .nav-logo-tagline {
+            font-size: 0.65rem;
+            color: var(--gold);
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            font-weight: 500;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 36px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            font-size: 0.85rem;
+            font-weight: 500;
+            color: rgba(255,255,255,0.8);
+            text-decoration: none;
+            transition: var(--transition-fast);
+            position: relative;
+            letter-spacing: 0.5px;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 1.5px;
+            background: var(--gold);
+            transition: var(--transition);
+        }
+
+        .nav-links a:hover {
+            color: var(--gold);
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        .nav-cta {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+
+        .nav-phone {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            color: var(--white-pure);
+            text-decoration: none;
+            font-size: 0.85rem;
+            font-weight: 500;
+            transition: var(--transition-fast);
+        }
+
+        .nav-phone:hover {
+            color: var(--gold);
+        }
+
+        .nav-phone i {
+            color: var(--gold);
+            font-size: 0.8rem;
+        }
+
+        .hamburger {
+            display: none;
+            flex-direction: column;
+            gap: 5px;
+            cursor: pointer;
+            z-index: 1001;
+            padding: 8px;
+        }
+
+        .hamburger span {
+            width: 24px;
+            height: 2px;
+            background: var(--white-pure);
+            transition: var(--transition);
+            border-radius: 2px;
+        }
+
+        .hamburger.active span:nth-child(1) {
+            transform: rotate(45deg) translate(5px, 5px);
+        }
+
+        .hamburger.active span:nth-child(2) {
+            opacity: 0;
+        }
+
+        .hamburger.active span:nth-child(3) {
+            transform: rotate(-45deg) translate(5px, -5px);
+        }
+
+        .mobile-menu {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: var(--navy);
+            z-index: 999;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 32px;
+            opacity: 0;
+            transition: var(--transition);
+        }
+
+        .mobile-menu.active {
+            display: flex;
+            opacity: 1;
+        }
+
+        .mobile-menu a {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            color: var(--white-pure);
+            text-decoration: none;
+            transition: var(--transition-fast);
+        }
+
+        .mobile-menu a:hover {
+            color: var(--gold);
+        }
+
+        /* ============ HERO ============ */
+        .hero {
+            position: relative;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            overflow: hidden;
+            background: var(--navy);
+        }
+
+        .hero-bg {
+            position: absolute;
+            inset: 0;
+            z-index: 1;
+        }
+
+        .hero-bg img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            opacity: 0.35;
+        }
+
+        .hero-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(135deg, rgba(10,25,47,0.95) 0%, rgba(10,25,47,0.7) 50%, rgba(10,25,47,0.5) 100%);
+            z-index: 2;
+        }
+
+        .hero-particles {
+            position: absolute;
+            inset: 0;
+            z-index: 3;
+            overflow: hidden;
+        }
+
+        .particle {
+            position: absolute;
+            width: 2px;
+            height: 2px;
+            background: var(--gold);
+            border-radius: 50%;
+            opacity: 0;
+            animation: floatParticle 8s infinite;
+        }
+
+        @keyframes floatParticle {
+            0% { opacity: 0; transform: translateY(100vh) scale(0); }
+            10% { opacity: 0.6; }
+            90% { opacity: 0.6; }
+            100% { opacity: 0; transform: translateY(-10vh) scale(1); }
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 10;
+            max-width: 1320px;
+            margin: 0 auto;
+            padding: 120px 32px 80px;
+            width: 100%;
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 8px 20px;
+            background: rgba(197,160,89,0.12);
+            border: 1px solid rgba(197,160,89,0.25);
+            border-radius: 50px;
+            margin-bottom: 32px;
+            animation: fadeInUp 0.8s ease 0.2s both;
+        }
+
+        .hero-badge span {
+            font-size: 0.75rem;
+            font-weight: 600;
+            color: var(--gold);
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .hero-badge-dot {
+            width: 6px;
+            height: 6px;
+            background: var(--gold);
+            border-radius: 50%;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.4; }
+        }
+
+        .hero-title {
+            font-size: clamp(2.5rem, 5.5vw, 4.5rem);
+            color: var(--white-pure);
+            margin-bottom: 24px;
+            font-weight: 700;
+            line-height: 1.1;
+            animation: fadeInUp 0.8s ease 0.4s both;
+        }
+
+        .hero-title .gold {
+            color: var(--gold);
+            position: relative;
+        }
+
+        .hero-description {
+            font-size: clamp(1rem, 1.5vw, 1.2rem);
+            color: rgba(255,255,255,0.7);
+            max-width: 600px;
+            margin-bottom: 48px;
+            line-height: 1.8;
+            font-weight: 300;
+            animation: fadeInUp 0.8s ease 0.6s both;
+        }
+
+        .hero-actions {
+            display: flex;
+            gap: 16px;
+            margin-bottom: 64px;
+            animation: fadeInUp 0.8s ease 0.8s both;
+            flex-wrap: wrap;
+        }
+
+        .hero-stats {
+            display: flex;
+            gap: 48px;
+            padding-top: 48px;
+            border-top: 1px solid rgba(255,255,255,0.08);
+            animation: fadeInUp 0.8s ease 1s both;
+            flex-wrap: wrap;
+        }
+
+        .hero-stat {
+            text-align: left;
+        }
+
+        .hero-stat-number {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--gold);
+            line-height: 1;
+            margin-bottom: 4px;
+        }
+
+        .hero-stat-label {
+            font-size: 0.8rem;
+            color: rgba(255,255,255,0.5);
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            font-weight: 500;
+        }
+
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* ============ SEARCH BAR ============ */
+        .search-section {
+            position: relative;
+            z-index: 20;
+            margin-top: -48px;
+            padding: 0 32px;
+        }
+
+        .search-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: var(--white-pure);
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-xl);
+            padding: 32px;
+        }
+
+        .search-tabs {
+            display: flex;
+            gap: 4px;
+            margin-bottom: 24px;
+            background: var(--gray-100);
+            border-radius: var(--radius-sm);
+            padding: 4px;
+            width: fit-content;
+        }
+
+        .search-tab {
+            padding: 10px 24px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: var(--gray-600);
+            background: transparent;
+            border: none;
+            border-radius: var(--radius-sm);
+            cursor: pointer;
+            transition: var(--transition-fast);
+            font-family: 'Inter', sans-serif;
+        }
+
+        .search-tab.active {
+            background: var(--navy);
+            color: var(--white-pure);
+        }
+
+        .search-tab:hover:not(.active) {
+            color: var(--navy);
+        }
+
+        .search-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr) auto;
+            gap: 16px;
+            align-items: end;
+        }
+
+        .search-field {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+
+        .search-field label {
+            font-size: 0.7rem;
+            font-weight: 600;
+            color: var(--gray-500);
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+        }
+
+        .search-field select,
+        .search-field input {
+            padding: 14px 16px;
+            border: 1.5px solid var(--gray-200);
+            border-radius: var(--radius-sm);
+            font-family: 'Inter', sans-serif;
+            font-size: 0.9rem;
+            color: var(--navy);
+            background: var(--white);
+            transition: var(--transition-fast);
+            appearance: none;
+            -webkit-appearance: none;
+        }
+
+        .search-field select {
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%23495057' stroke-width='2'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+            background-repeat: no-repeat;
+            background-position: right 16px center;
+            padding-right: 40px;
+        }
+
+        .search-field select:focus,
+        .search-field input:focus {
+            outline: none;
+            border-color: var(--gold);
+            box-shadow: 0 0 0 3px rgba(197,160,89,0.15);
+        }
+
+        .search-btn {
+            padding: 14px 32px;
+            background: var(--gold);
+            color: var(--navy);
+            border: none;
+            border-radius: var(--radius-sm);
+            font-family: 'Inter', sans-serif;
+            font-size: 0.85rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            white-space: nowrap;
+            letter-spacing: 0.5px;
+        }
+
+        .search-btn:hover {
+            background: var(--gold-light);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-gold);
+        }
+
+        .search-advanced {
+            margin-top: 16px;
+            display: flex;
+            align-items: center;
+            gap: 24px;
+            flex-wrap: wrap;
+        }
+
+        .search-advanced a {
+            font-size: 0.8rem;
+            color: var(--gold);
+            text-decoration: none;
+            font-weight: 500;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            transition: var(--transition-fast);
+        }
+
+        .search-advanced a:hover {
+            color: var(--gold-dark);
+        }
+
+        /* ============ FEATURED PROPERTIES ============ */
+        .featured {
+            padding: 120px 32px;
+            max-width: 1320px;
+            margin: 0 auto;
+        }
+
+        .featured-header {
+            display: flex;
+            align-items: flex-end;
+            justify-content: space-between;
+            margin-bottom: 60px;
+            flex-wrap: wrap;
+            gap: 24px;
+        }
+
+        .property-filters {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+
+        .filter-btn {
+            padding: 10px 22px;
+            font-size: 0.8rem;
+            font-weight: 500;
+            color: var(--gray-600);
+            background: transparent;
+            border: 1.5px solid var(--gray-200);
+            border-radius: 50px;
+            cursor: pointer;
+            transition: var(--transition-fast);
+            font-family: 'Inter', sans-serif;
+        }
+
+        .filter-btn.active,
+        .filter-btn:hover {
+            border-color: var(--navy);
+            color: var(--navy);
+            background: rgba(10,25,47,0.04);
+        }
+
+        .filter-btn.active {
+            background: var(--navy);
+            color: var(--white-pure);
+            border-color: var(--navy);
+        }
+
+        .properties-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 28px;
+        }
+
+        .property-card {
+            background: var(--white-pure);
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            transition: var(--transition);
+            border: 1px solid var(--gray-200);
+            position: relative;
+        }
+
+        .property-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-xl);
+            border-color: transparent;
+        }
+
+        .property-card-image {
+            position: relative;
+            height: 260px;
+            overflow: hidden;
+        }
+
+        .property-card-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition-slow);
+        }
+
+        .property-card:hover .property-card-image img {
+            transform: scale(1.05);
+        }
+
+        .property-badge {
+            position: absolute;
+            top: 16px;
+            left: 16px;
+            padding: 6px 14px;
+            font-size: 0.7rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            border-radius: var(--radius-sm);
+            z-index: 5;
+        }
+
+        .badge-sale {
+            background: var(--navy);
+            color: var(--white-pure);
+        }
+
+        .badge-new {
+            background: var(--gold);
+            color: var(--navy);
+        }
+
+        .badge-premium {
+            background: linear-gradient(135deg, var(--gold), var(--gold-light));
+            color: var(--navy);
+        }
+
+        .property-favorite {
+            position: absolute;
+            top: 16px;
+            right: 16px;
+            width: 38px;
+            height: 38px;
+            background: rgba(255,255,255,0.9);
+            backdrop-filter: blur(10px);
+            border: none;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: var(--transition-fast);
+            z-index: 5;
+            color: var(--gray-500);
+            font-size: 0.9rem;
+        }
+
+        .property-favorite:hover,
+        .property-favorite.liked {
+            background: var(--gold);
+            color: var(--white-pure);
+        }
+
+        .property-image-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 60%;
+            background: linear-gradient(to top, rgba(10,25,47,0.5), transparent);
+            pointer-events: none;
+        }
+
+        .property-card-body {
+            padding: 24px;
+        }
+
+        .property-price {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.6rem;
+            font-weight: 700;
+            color: var(--navy);
+            margin-bottom: 4px;
+        }
+
+        .property-price-note {
+            font-size: 0.75rem;
+            color: var(--gray-500);
+            margin-bottom: 12px;
+        }
+
+        .property-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: var(--navy);
+            margin-bottom: 8px;
+            line-height: 1.3;
+        }
+
+        .property-location {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 0.8rem;
+            color: var(--gray-500);
+            margin-bottom: 20px;
+        }
+
+        .property-location i {
+            color: var(--gold);
+            font-size: 0.75rem;
+        }
+
+        .property-features {
+            display: flex;
+            gap: 20px;
+            padding-top: 16px;
+            border-top: 1px solid var(--gray-200);
+        }
+
+        .property-feature {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 0.8rem;
+            color: var(--gray-600);
+        }
+
+        .property-feature i {
+            color: var(--gray-400);
+            font-size: 0.85rem;
+            width: 16px;
+            text-align: center;
+        }
+
+        .property-card-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 16px 24px;
+            border-top: 1px solid var(--gray-100);
+        }
+
+        .property-dpe {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .dpe-badge {
+            width: 28px;
+            height: 18px;
+            border-radius: 3px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.65rem;
+            font-weight: 700;
+            color: var(--white-pure);
+        }
+
+        .dpe-a { background: #30A54A; }
+        .dpe-b { background: #5ABF6A; }
+        .dpe-c { background: #C5C530; }
+        .dpe-d { background: #E5C520; }
+        .dpe-e { background: #E59520; }
+
+        .property-visit-btn {
+            font-size: 0.75rem;
+            font-weight: 600;
+            color: var(--gold);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            transition: var(--transition-fast);
+        }
+
+        .property-visit-btn:hover {
+            color: var(--gold-dark);
+            gap: 10px;
+        }
+
+        /* ============ ABOUT / AGENCY MESSAGE ============ */
+        .about {
+            padding: 120px 32px;
+            background: var(--navy);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .about::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -20%;
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(197,160,89,0.08) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+
+        .about-container {
+            max-width: 1320px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 80px;
+            align-items: center;
+        }
+
+        .about-content {
+            position: relative;
+            z-index: 2;
+        }
+
+        .about-content .section-label {
+            color: var(--gold);
+        }
+
+        .about-content .section-title {
+            color: var(--white-pure);
+        }
+
+        .about-message {
+            font-size: 1.05rem;
+            color: rgba(255,255,255,0.7);
+            line-height: 1.9;
+            margin-bottom: 32px;
+            font-weight: 300;
+        }
+
+        .about-values {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+            margin-top: 40px;
+        }
+
+        .about-value {
+            text-align: center;
+            padding: 24px 16px;
+            border-radius: var(--radius-md);
+            background: rgba(255,255,255,0.04);
+            border: 1px solid rgba(255,255,255,0.06);
+            transition: var(--transition);
+        }
+
+        .about-value:hover {
+            background: rgba(197,160,89,0.08);
+            border-color: rgba(197,160,89,0.2);
+            transform: translateY(-4px);
+        }
+
+        .about-value-icon {
+            width: 48px;
+            height: 48px;
+            margin: 0 auto 12px;
+            background: rgba(197,160,89,0.12);
+            border-radius: var(--radius-md);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--gold);
+            font-size: 1.1rem;
+        }
+
+        .about-value h4 {
+            font-family: 'Inter', sans-serif;
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: var(--white-pure);
+            margin-bottom: 4px;
+        }
+
+        .about-value p {
+            font-size: 0.75rem;
+            color: rgba(255,255,255,0.5);
+        }
+
+        .about-image {
+            position: relative;
+            z-index: 2;
+        }
+
+        .about-image-main {
+            width: 100%;
+            height: 500px;
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            box-shadow: var(--shadow-xl);
+        }
+
+        .about-image-main img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .about-image-float {
+            position: absolute;
+            bottom: -30px;
+            left: -30px;
+            width: 200px;
+            padding: 24px;
+            background: var(--gold);
+            border-radius: var(--radius-md);
+            text-align: center;
+            box-shadow: var(--shadow-gold);
+        }
+
+        .about-image-float-number {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--navy);
+            line-height: 1;
+        }
+
+        .about-image-float-text {
+            font-size: 0.75rem;
+            color: var(--navy);
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-top: 4px;
+        }
+
+        /* ============ SERVICES ============ */
+        .services {
+            padding: 120px 32px;
+            background: var(--white);
+        }
+
+        .services-container {
+            max-width: 1320px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 24px;
+            margin-top: 60px;
+        }
+
+        .service-card {
+            padding: 40px 28px;
+            background: var(--white-pure);
+            border-radius: var(--radius-lg);
+            border: 1px solid var(--gray-200);
+            transition: var(--transition);
+            text-align: left;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: var(--gold);
+            transform: scaleX(0);
+            transition: var(--transition);
+        }
+
+        .service-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-lg);
+            border-color: transparent;
+        }
+
+        .service-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .service-icon {
+            width: 56px;
+            height: 56px;
+            background: linear-gradient(135deg, rgba(197,160,89,0.12), rgba(197,160,89,0.05));
+            border-radius: var(--radius-md);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--gold);
+            font-size: 1.3rem;
+            margin-bottom: 24px;
+            transition: var(--transition);
+        }
+
+        .service-card:hover .service-icon {
+            background: var(--gold);
+            color: var(--navy);
+        }
+
+        .service-card h3 {
+            font-family: 'Inter', sans-serif;
+            font-size: 1rem;
+            font-weight: 700;
+            color: var(--navy);
+            margin-bottom: 12px;
+        }
+
+        .service-card p {
+            font-size: 0.85rem;
+            color: var(--gray-600);
+            line-height: 1.7;
+        }
+
+        /* ============ ESTIMATION AI ============ */
+        .estimation {
+            padding: 120px 32px;
+            background: var(--gray-100);
+        }
+
+        .estimation-container {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .estimation-widget {
+            background: var(--white-pure);
+            border-radius: var(--radius-xl);
+            padding: 48px;
+            box-shadow: var(--shadow-lg);
+            margin-top: 48px;
+            border: 1px solid var(--gray-200);
+        }
+
+        .estimation-steps {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            margin-bottom: 40px;
+        }
+
+        .estimation-step {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .estimation-step-number {
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.75rem;
+            font-weight: 700;
+            border: 2px solid var(--gray-300);
+            color: var(--gray-500);
+            transition: var(--transition);
+        }
+
+        .estimation-step.active .estimation-step-number {
+            background: var(--gold);
+            border-color: var(--gold);
+            color: var(--navy);
+        }
+
+        .estimation-step.completed .estimation-step-number {
+            background: var(--navy);
+            border-color: var(--navy);
+            color: var(--white-pure);
+        }
+
+        .estimation-step-label {
+            font-size: 0.75rem;
+            font-weight: 500;
+            color: var(--gray-500);
+            display: none;
+        }
+
+        .estimation-step.active .estimation-step-label {
+            color: var(--navy);
+        }
+
+        .estimation-step-line {
+            width: 40px;
+            height: 2px;
+            background: var(--gray-300);
+        }
+
+        .estimation-step.completed + .estimation-step-line {
+            background: var(--navy);
+        }
+
+        .estimation-form {
+            display: none;
+        }
+
+        .estimation-form.active {
+            display: block;
+            animation: fadeInUp 0.5s ease;
+        }
+
+        .estimation-form h3 {
+            font-size: 1.3rem;
+            margin-bottom: 24px;
+            color: var(--navy);
+        }
+
+        .estimation-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+            margin-bottom: 32px;
+        }
+
+        .estimation-field {
+            text-align: left;
+        }
+
+        .estimation-field label {
+            display: block;
+            font-size: 0.75rem;
+            font-weight: 600;
+            color: var(--gray-500);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 6px;
+        }
+
+        .estimation-field select,
+        .estimation-field input {
+            width: 100%;
+            padding: 14px 16px;
+            border: 1.5px solid var(--gray-200);
+            border-radius: var(--radius-sm);
+            font-family: 'Inter', sans-serif;
+            font-size: 0.9rem;
+            color: var(--navy);
+            background: var(--white);
+            transition: var(--transition-fast);
+        }
+
+        .estimation-field select:focus,
+        .estimation-field input:focus {
+            outline: none;
+            border-color: var(--gold);
+            box-shadow: 0 0 0 3px rgba(197,160,89,0.15);
+        }
+
+        .estimation-actions {
+            display: flex;
+            justify-content: space-between;
+            gap: 16px;
+        }
+
+        .estimation-result {
+            display: none;
+            text-align: center;
+        }
+
+        .estimation-result.active {
+            display: block;
+            animation: fadeInUp 0.5s ease;
+        }
+
+        .estimation-result-icon {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, var(--gold), var(--gold-light));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 24px;
+            font-size: 2rem;
+            color: var(--navy);
+        }
+
+        .estimation-result h3 {
+            font-size: 1.3rem;
+            margin-bottom: 8px;
+        }
+
+        .estimation-result-price {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--gold);
+            margin-bottom: 16px;
+        }
+
+        .estimation-result p {
+            color: var(--gray-600);
+            font-size: 0.9rem;
+            margin-bottom: 24px;
+        }
+
+        /* ============ TESTIMONIALS ============ */
+        .testimonials {
+            padding: 120px 32px;
+            background: var(--white);
+        }
+
+        .testimonials-container {
+            max-width: 1320px;
+            margin: 0 auto;
+        }
+
+        .testimonials-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+            margin-bottom: 60px;
+            flex-wrap: wrap;
+            gap: 24px;
+        }
+
+        .testimonials-rating {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .testimonials-stars {
+            display: flex;
+            gap: 3px;
+            color: var(--gold);
+            font-size: 1.1rem;
+        }
+
+        .testimonials-rating-text {
+            font-size: 0.85rem;
+            color: var(--gray-600);
+        }
+
+        .testimonials-rating-text strong {
+            color: var(--navy);
+        }
+
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 28px;
+        }
+
+        .testimonial-card {
+            padding: 32px;
+            background: var(--white-pure);
+            border-radius: var(--radius-lg);
+            border: 1px solid var(--gray-200);
+            transition: var(--transition);
+            position: relative;
+        }
+
+        .testimonial-card:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-lg);
+            border-color: transparent;
+        }
+
+        .testimonial-quote {
+            position: absolute;
+            top: 24px;
+            right: 24px;
+            font-size: 2.5rem;
+            color: var(--gray-200);
+            font-family: 'Playfair Display', serif;
+            line-height: 1;
+        }
+
+        .testimonial-stars {
+            display: flex;
+            gap: 3px;
+            color: var(--gold);
+            font-size: 0.8rem;
+            margin-bottom: 16px;
+        }
+
+        .testimonial-text {
+            font-size: 0.9rem;
+            color: var(--gray-700);
+            line-height: 1.8;
+            margin-bottom: 24px;
+            font-style: italic;
+        }
+
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .testimonial-avatar {
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--navy), var(--navy-light));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--gold);
+            font-family: 'Playfair Display', serif;
+            font-weight: 700;
+            font-size: 1rem;
+        }
+
+        .testimonial-author-info h4 {
+            font-family: 'Inter', sans-serif;
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: var(--navy);
+        }
+
+        .testimonial-author-info p {
+            font-size: 0.75rem;
+            color: var(--gray-500);
+        }
+
+        /* ============ BLOG ============ */
+        .blog {
+            padding: 120px 32px;
+            background: var(--gray-100);
+        }
+
+        .blog-container {
+            max-width: 1320px;
+            margin: 0 auto;
+        }
+
+        .blog-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 28px;
+            margin-top: 60px;
+        }
+
+        .blog-card {
+            background: var(--white-pure);
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            border: 1px solid var(--gray-200);
+            transition: var(--transition);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .blog-card:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-lg);
+            border-color: transparent;
+        }
+
+        .blog-card-image {
+            height: 220px;
+            overflow: hidden;
+        }
+
+        .blog-card-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition-slow);
+        }
+
+        .blog-card:hover .blog-card-image img {
+            transform: scale(1.05);
+        }
+
+        .blog-card-body {
+            padding: 28px;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .blog-card-category {
+            display: inline-block;
+            padding: 4px 12px;
+            font-size: 0.65rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            color: var(--gold);
+            background: rgba(197,160,89,0.1);
+            border-radius: 50px;
+            width: fit-content;
+            margin-bottom: 16px;
+        }
+
+        .blog-card-title {
+            font-size: 1.15rem;
+            color: var(--navy);
+            margin-bottom: 12px;
+            line-height: 1.4;
+            transition: var(--transition-fast);
+        }
+
+        .blog-card:hover .blog-card-title {
+            color: var(--gold);
+        }
+
+        .blog-card-excerpt {
+            font-size: 0.85rem;
+            color: var(--gray-600);
+            line-height: 1.7;
+            margin-bottom: 20px;
+            flex: 1;
+        }
+
+        .blog-card-meta {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding-top: 16px;
+            border-top: 1px solid var(--gray-100);
+        }
+
+        .blog-card-date {
+            font-size: 0.75rem;
+            color: var(--gray-500);
+        }
+
+        .blog-card-link {
+            font-size: 0.8rem;
+            font-weight: 600;
+            color: var(--gold);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            transition: var(--transition-fast);
+        }
+
+        .blog-card-link:hover {
+            gap: 10px;
+        }
+
+        /* ============ CTA SECTION ============ */
+        .cta-section {
+            padding: 100px 32px;
+            background: linear-gradient(135deg, var(--navy) 0%, var(--navy-light) 100%);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .cta-section::before {
+            content: '';
+            position: absolute;
+            top: -100px;
+            left: -100px;
+            width: 400px;
+            height: 400px;
+            background: radial-gradient(circle, rgba(197,160,89,0.1) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+
+        .cta-section::after {
+            content: '';
+            position: absolute;
+            bottom: -100px;
+            right: -100px;
+            width: 400px;
+            height: 400px;
+            background: radial-gradient(circle, rgba(197,160,89,0.08) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+
+        .cta-container {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+            position: relative;
+            z-index: 2;
+        }
+
+        .cta-container h2 {
+            font-size: clamp(2rem, 4vw, 2.8rem);
+            color: var(--white-pure);
+            margin-bottom: 16px;
+        }
+
+        .cta-container p {
+            font-size: 1.05rem;
+            color: rgba(255,255,255,0.6);
+            margin-bottom: 40px;
+            line-height: 1.8;
+        }
+
+        .cta-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+
+        /* ============ FOOTER ============ */
+        .footer {
+            background: var(--navy);
+            padding: 80px 32px 0;
+        }
+
+        .footer-container {
+            max-width: 1320px;
+            margin: 0 auto;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 48px;
+            padding-bottom: 60px;
+            border-bottom: 1px solid rgba(255,255,255,0.06);
+        }
+
+        .footer-brand {
+            max-width: 320px;
+        }
+
+        .footer-logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 20px;
+        }
+
+        .footer-logo-icon {
+            width: 40px;
+            height: 40px;
+            background: var(--gold);
+            border-radius: var(--radius-sm);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Playfair Display', serif;
+            font-weight: 700;
+            font-size: 1.1rem;
+            color: var(--navy);
+        }
+
+        .footer-logo-text {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--white-pure);
+        }
+
+        .footer-brand p {
+            font-size: 0.85rem;
+            color: rgba(255,255,255,0.5);
+            line-height: 1.8;
+            margin-bottom: 24px;
+        }
+
+        .footer-social {
+            display: flex;
+            gap: 12px;
+        }
+
+        .footer-social a {
+            width: 40px;
+            height: 40px;
+            background: rgba(255,255,255,0.06);
+            border-radius: var(--radius-sm);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: rgba(255,255,255,0.5);
+            text-decoration: none;
+            transition: var(--transition-fast);
+            font-size: 0.9rem;
+        }
+
+        .footer-social a:hover {
+            background: var(--gold);
+            color: var(--navy);
+        }
+
+        .footer-column h4 {
+            font-family: 'Inter', sans-serif;
+            font-size: 0.8rem;
+            font-weight: 700;
+            color: var(--white-pure);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 24px;
+        }
+
+        .footer-column ul {
+            list-style: none;
+        }
+
+        .footer-column ul li {
+            margin-bottom: 12px;
+        }
+
+        .footer-column ul li a {
+            font-size: 0.85rem;
+            color: rgba(255,255,255,0.5);
+            text-decoration: none;
+            transition: var(--transition-fast);
+        }
+
+        .footer-column ul li a:hover {
+            color: var(--gold);
+            padding-left: 4px;
+        }
+
+        .footer-contact-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            margin-bottom: 16px;
+        }
+
+        .footer-contact-item i {
+            color: var(--gold);
+            font-size: 0.85rem;
+            margin-top: 4px;
+            width: 16px;
+            text-align: center;
+        }
+
+        .footer-contact-item span,
+        .footer-contact-item a {
+            font-size: 0.85rem;
+            color: rgba(255,255,255,0.5);
+            text-decoration: none;
+            line-height: 1.6;
+        }
+
+        .footer-contact-item a:hover {
+            color: var(--gold);
+        }
+
+        .footer-bottom {
+            padding: 24px 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+
+        .footer-bottom p {
+            font-size: 0.75rem;
+            color: rgba(255,255,255,0.35);
+        }
+
+        .footer-legal {
+            display: flex;
+            gap: 24px;
+        }
+
+        .footer-legal a {
+            font-size: 0.75rem;
+            color: rgba(255,255,255,0.35);
+            text-decoration: none;
+            transition: var(--transition-fast);
+        }
+
+        .footer-legal a:hover {
+            color: var(--gold);
+        }
+
+        .footer-siren {
+            font-size: 0.7rem;
+            color: rgba(255,255,255,0.25);
+            text-align: center;
+            padding: 16px 0;
+            border-top: 1px solid rgba(255,255,255,0.04);
+        }
+
+        /* ============ WHATSAPP BUTTON ============ */
+        .whatsapp-btn {
+            position: fixed;
+            bottom: 28px;
+            right: 28px;
+            width: 60px;
+            height: 60px;
+            background: #25D366;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.6rem;
+            text-decoration: none;
+            box-shadow: 0 4px 20px rgba(37,211,102,0.4);
+            z-index: 998;
+            transition: var(--transition);
+            animation: whatsappPulse 2s infinite;
+        }
+
+        .whatsapp-btn:hover {
+            transform: scale(1.1);
+            box-shadow: 0 6px 30px rgba(37,211,102,0.5);
+        }
+
+        @keyframes whatsappPulse {
+            0% { box-shadow: 0 4px 20px rgba(37,211,102,0.4); }
+            50% { box-shadow: 0 4px 30px rgba(37,211,102,0.6), 0 0 0 10px rgba(37,211,102,0.1); }
+            100% { box-shadow: 0 4px 20px rgba(37,211,102,0.4); }
+        }
+
+        .whatsapp-tooltip {
+            position: absolute;
+            right: 72px;
+            top: 50%;
+            transform: translateY(-50%);
+            background: var(--white-pure);
+            color: var(--navy);
+            padding: 10px 16px;
+            border-radius: var(--radius-sm);
+            font-size: 0.8rem;
+            font-weight: 600;
+            white-space: nowrap;
+            box-shadow: var(--shadow-md);
+            opacity: 0;
+            pointer-events: none;
+            transition: var(--transition-fast);
+        }
+
+        .whatsapp-btn:hover .whatsapp-tooltip {
+            opacity: 1;
+        }
+
+        /* ============ REVIEWS MODAL ============ */
+        .modal-overlay {
+            position: fixed;
+            inset: 0;
+            background: rgba(10,25,47,0.7);
+            backdrop-filter: blur(8px);
+            z-index: 2000;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            opacity: 0;
+            transition: var(--transition);
+        }
+
+        .modal-overlay.active {
+            display: flex;
+            opacity: 1;
+        }
+
+        .modal {
+            background: var(--white-pure);
+            border-radius: var(--radius-xl);
+            max-width: 560px;
+            width: 100%;
+            max-height: 90vh;
+            overflow-y: auto;
+            position: relative;
+            transform: scale(0.9);
+            transition: var(--transition);
+        }
+
+        .modal-overlay.active .modal {
+            transform: scale(1);
+        }
+
+        .modal-header {
+            padding: 32px 32px 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+        }
+
+        .modal-header h2 {
+            font-size: 1.5rem;
+            color: var(--navy);
+        }
+
+        .modal-close {
+            width: 36px;
+            height: 36px;
+            background: var(--gray-100);
+            border: none;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: var(--transition-fast);
+            color: var(--gray-600);
+            font-size: 0.9rem;
+        }
+
+        .modal-close:hover {
+            background: var(--gray-200);
+            color: var(--navy);
+        }
+
+        .modal-body {
+            padding: 24px 32px 32px;
+        }
+
+        .rating-input {
+            display: flex;
+            gap: 8px;
+            justify-content: center;
+            margin-bottom: 24px;
+            direction: rtl;
+        }
+
+        .rating-input input {
+            display: none;
+        }
+
+        .rating-input label {
+            font-size: 1.8rem;
+            color: var(--gray-300);
+            cursor: pointer;
+            transition: var(--transition-fast);
+        }
+
+        .rating-input label:hover,
+        .rating-input label:hover ~ label,
+        .rating-input input:checked ~ label {
+            color: var(--gold);
+        }
+
+        .modal-form-field {
+            margin-bottom: 16px;
+        }
+
+        .modal-form-field label {
+            display: block;
+            font-size: 0.75rem;
+            font-weight: 600;
+            color: var(--gray-500);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 6px;
+        }
+
+        .modal-form-field input,
+        .modal-form-field textarea {
+            width: 100%;
+            padding: 14px 16px;
+            border: 1.5px solid var(--gray-200);
+            border-radius: var(--radius-sm);
+            font-family: 'Inter', sans-serif;
+            font-size: 0.9rem;
+            color: var(--navy);
+            transition: var(--transition-fast);
+            resize: vertical;
+        }
+
+        .modal-form-field textarea {
+            min-height: 100px;
+        }
+
+        .modal-form-field input:focus,
+        .modal-form-field textarea:focus {
+            outline: none;
+            border-color: var(--gold);
+            box-shadow: 0 0 0 3px rgba(197,160,89,0.15);
+        }
+
+        .modal-form-field .consent {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            font-size: 0.8rem;
+            color: var(--gray-600);
+        }
+
+        .modal-form-field .consent input[type="checkbox"] {
+            width: auto;
+            margin-top: 3px;
+            accent-color: var(--gold);
+        }
+
+        /* ============ COOKIE CONSENT ============ */
+        .cookie-banner {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: var(--navy);
+            padding: 20px 32px;
+            z-index: 3000;
+            display: none;
+            box-shadow: 0 -4px 30px rgba(0,0,0,0.2);
+        }
+
+        .cookie-banner.active {
+            display: block;
+            animation: slideUp 0.5s ease;
+        }
+
+        @keyframes slideUp {
+            from { transform: translateY(100%); }
+            to { transform: translateY(0); }
+        }
+
+        .cookie-content {
+            max-width: 1320px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 24px;
+            flex-wrap: wrap;
+        }
+
+        .cookie-text {
+            flex: 1;
+            min-width: 300px;
+        }
+
+        .cookie-text h4 {
+            font-family: 'Inter', sans-serif;
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: var(--white-pure);
+            margin-bottom: 4px;
+        }
+
+        .cookie-text p {
+            font-size: 0.8rem;
+            color: rgba(255,255,255,0.6);
+            line-height: 1.6;
+        }
+
+        .cookie-actions {
+            display: flex;
+            gap: 12px;
+            flex-shrink: 0;
+        }
+
+        .cookie-btn {
+            padding: 10px 24px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            border: none;
+            border-radius: var(--radius-sm);
+            cursor: pointer;
+            transition: var(--transition-fast);
+            font-family: 'Inter', sans-serif;
+        }
+
+        .cookie-accept {
+            background: var(--gold);
+            color: var(--navy);
+        }
+
+        .cookie-accept:hover {
+            background: var(--gold-light);
+        }
+
+        .cookie-decline {
+            background: transparent;
+            color: rgba(255,255,255,0.6);
+            border: 1px solid rgba(255,255,255,0.2);
+        }
+
+        .cookie-decline:hover {
+            border-color: rgba(255,255,255,0.4);
+            color: var(--white-pure);
+        }
+
+        /* ============ SCROLL ANIMATIONS ============ */
+        .reveal {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .reveal-delay-1 { transition-delay: 0.1s; }
+        .reveal-delay-2 { transition-delay: 0.2s; }
+        .reveal-delay-3 { transition-delay: 0.3s; }
+        .reveal-delay-4 { transition-delay: 0.4s; }
+
+        /* ============ COUNTER ANIMATION ============ */
+        .counter {
+            display: inline-block;
+        }
+
+        /* ============ BACK TO TOP ============ */
+        .back-to-top {
+            position: fixed;
+            bottom: 100px;
+            right: 28px;
+            width: 44px;
+            height: 44px;
+            background: var(--navy);
+            color: var(--gold);
+            border: 1px solid rgba(197,160,89,0.3);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            z-index: 997;
+            opacity: 0;
+            transform: translateY(20px);
+            transition: var(--transition);
+            font-size: 0.9rem;
+        }
+
+        .back-to-top.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .back-to-top:hover {
+            background: var(--gold);
+            color: var(--navy);
+        }
+
+        /* ============ LOADING ============ */
+        .page-loader {
+            position: fixed;
+            inset: 0;
+            background: var(--navy);
+            z-index: 9999;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            gap: 24px;
+            transition: opacity 0.5s ease;
+        }
+
+        .page-loader.hidden {
+            opacity: 0;
+            pointer-events: none;
+        }
+
+        .loader-logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--white-pure);
+        }
+
+        .loader-bar {
+            width: 120px;
+            height: 2px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 2px;
+            overflow: hidden;
+        }
+
+        .loader-bar-inner {
+            width: 0%;
+            height: 100%;
+            background: var(--gold);
+            border-radius: 2px;
+            animation: loadBar 1.5s ease forwards;
+        }
+
+        @keyframes loadBar {
+            to { width: 100%; }
+        }
+
+        /* ============ RESPONSIVE ============ */
+        @media (max-width: 1024px) {
+            .properties-grid { grid-template-columns: repeat(2, 1fr); }
+            .services-grid { grid-template-columns: repeat(2, 1fr); }
+            .about-container { grid-template-columns: 1fr; gap: 48px; }
+            .about-image { order: -1; }
+            .footer-grid { grid-template-columns: 1fr 1fr; }
+        }
+
+        @media (max-width: 768px) {
+            .nav-links { display: none; }
+            .nav-cta .nav-phone { display: none; }
+            .hamburger { display: flex; }
+
+            .search-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .search-btn { width: 100%; justify-content: center; }
+
+            .properties-grid { grid-template-columns: 1fr; }
+            .services-grid { grid-template-columns: 1fr; }
+            .testimonials-grid { grid-template-columns: 1fr; }
+            .blog-grid { grid-template-columns: 1fr; }
+            .footer-grid { grid-template-columns: 1fr; gap: 32px; }
+
+            .hero-stats { gap: 32px; }
+            .hero-actions { flex-direction: column; }
+            .hero-actions .btn { width: 100%; }
+
+            .about-values { grid-template-columns: 1fr; }
+            .about-image-float { position: relative; bottom: auto; left: auto; margin-top: 16px; }
+
+            .estimation-grid { grid-template-columns: 1fr; }
+            .estimation-widget { padding: 28px; }
+
+            .cta-buttons { flex-direction: column; align-items: center; }
+
+            .footer-bottom { flex-direction: column; text-align: center; }
+            .footer-legal { justify-content: center; }
+
+            .cookie-content { flex-direction: column; text-align: center; }
+            .cookie-actions { width: 100%; justify-content: center; }
+
+            .modal { margin: 10px; }
+            .modal-body { padding: 20px 24px 24px; }
+        }
+
+        @media (max-width: 480px) {
+            .hero-title { font-size: 2rem; }
+            .section-title { font-size: 1.8rem; }
+            .search-container { padding: 20px; }
+            .hero-stats { flex-direction: column; gap: 20px; }
+        }
+
+        /* ============ SPECIAL EFFECTS ============ */
+        .gradient-text {
+            background: linear-gradient(135deg, var(--gold), var(--gold-light));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .glass {
+            background: rgba(255,255,255,0.05);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255,255,255,0.08);
+        }
+
+        /* ============ PROPERTY GALLERY LIGHTBOX ============ */
+        .lightbox {
+            position: fixed;
+            inset: 0;
+            background: rgba(10,25,47,0.95);
+            z-index: 3000;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: 40px;
+        }
+
+        .lightbox.active {
+            display: flex;
+        }
+
+        .lightbox img {
+            max-width: 90%;
+            max-height: 80vh;
+            object-fit: contain;
+            border-radius: var(--radius-md);
+        }
+
+        .lightbox-close {
+            position: absolute;
+            top: 24px;
+            right: 24px;
+            width: 48px;
+            height: 48px;
+            background: rgba(255,255,255,0.1);
+            border: none;
+            border-radius: 50%;
+            color: var(--white-pure);
+            font-size: 1.2rem;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: var(--transition-fast);
+        }
+
+        .lightbox-close:hover {
+            background: rgba(255,255,255,0.2);
+        }
+
+        /* ============ MARQUEE ============ */
+        .marquee-section {
+            padding: 40px 0;
+            background: var(--navy);
+            overflow: hidden;
+            border-top: 1px solid rgba(255,255,255,0.04);
+            border-bottom: 1px solid rgba(255,255,255,0.04);
+        }
+
+        .marquee-track {
+            display: flex;
+            animation: marquee 30s linear infinite;
+            width: max-content;
+        }
+
+        .marquee-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 0 48px;
+            white-space: nowrap;
+        }
+
+        .marquee-item span {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.1rem;
+            color: rgba(255,255,255,0.3);
+            font-weight: 500;
+        }
+
+        .marquee-item .dot {
+            width: 6px;
+            height: 6px;
+            background: var(--gold);
+            border-radius: 50%;
+            opacity: 0.5;
+        }
+
+        @keyframes marquee {
+            from { transform: translateX(0); }
+            to { transform: translateX(-50%); }
+        }
+
+        /* ============ NEWSLETTER ============ */
+        .newsletter-form {
+            display: flex;
+            gap: 8px;
+            margin-top: 16px;
+        }
+
+        .newsletter-form input {
+            flex: 1;
+            padding: 12px 16px;
+            border: 1.5px solid rgba(255,255,255,0.1);
+            border-radius: var(--radius-sm);
+            background: rgba(255,255,255,0.05);
+            color: var(--white-pure);
+            font-family: 'Inter', sans-serif;
+            font-size: 0.85rem;
+        }
+
+        .newsletter-form input::placeholder {
+            color: rgba(255,255,255,0.3);
+        }
+
+        .newsletter-form input:focus {
+            outline: none;
+            border-color: var(--gold);
+        }
+
+        .newsletter-form button {
+            padding: 12px 20px;
+            background: var(--gold);
+            color: var(--navy);
+            border: none;
+            border-radius: var(--radius-sm);
+            font-weight: 700;
+            cursor: pointer;
+            transition: var(--transition-fast);
+            font-family: 'Inter', sans-serif;
+        }
+
+        .newsletter-form button:hover {
+            background: var(--gold-light);
+        }
+
+        /* ============ PROPERTY DETAIL MODAL ============ */
+        .property-modal {
+            position: fixed;
+            inset: 0;
+            background: rgba(10,25,47,0.8);
+            backdrop-filter: blur(8px);
+            z-index: 2500;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .property-modal.active {
+            display: flex;
+        }
+
+        .property-modal-content {
+            background: var(--white-pure);
+            border-radius: var(--radius-xl);
+            max-width: 900px;
+            width: 100%;
+            max-height: 90vh;
+            overflow-y: auto;
+        }
+
+        .property-modal-header {
+            position: relative;
+            height: 350px;
+            overflow: hidden;
+            border-radius: var(--radius-xl) var(--radius-xl) 0 0;
+        }
+
+        .property-modal-header img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .property-modal-close {
+            position: absolute;
+            top: 16px;
+            right: 16px;
+            width: 40px;
+            height: 40px;
+            background: rgba(255,255,255,0.9);
+            border: none;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            font-size: 1rem;
+            color: var(--navy);
+            z-index: 5;
+        }
+
+        .property-modal-body {
+            padding: 32px;
+        }
+
+        .property-modal-price {
+            font-family: 'Playfair Display', serif;
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--navy);
+            margin-bottom: 4px;
+        }
+
+        .property-modal-title {
+            font-size: 1.3rem;
+            color: var(--navy);
+            margin-bottom: 8px;
+        }
+
+        .property-modal-location {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            color: var(--gray-500);
+            font-size: 0.9rem;
+            margin-bottom: 24px;
+        }
+
+        .property-modal-location i { color: var(--gold); }
+
+        .property-modal-features {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 16px;
+            margin-bottom: 24px;
+        }
+
+        .property-modal-feature {
+            text-align: center;
+            padding: 16px;
+            background: var(--gray-100);
+            border-radius: var(--radius-md);
+        }
+
+        .property-modal-feature i {
+            font-size: 1.2rem;
+            color: var(--gold);
+            margin-bottom: 8px;
+        }
+
+        .property-modal-feature .value {
+            font-weight: 700;
+            color: var(--navy);
+            font-size: 0.95rem;
+        }
+
+        .property-modal-feature .label {
+            font-size: 0.7rem;
+            color: var(--gray-500);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .property-modal-description {
+            font-size: 0.9rem;
+            color: var(--gray-600);
+            line-height: 1.8;
+            margin-bottom: 24px;
+        }
+
+        .property-modal-actions {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .monthly-calc {
+            margin-top: 24px;
+            padding: 24px;
+            background: var(--gray-100);
+            border-radius: var(--radius-md);
+        }
+
+        .monthly-calc h4 {
+            font-family: 'Inter', sans-serif;
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: var(--navy);
+            margin-bottom: 16px;
+        }
+
+        .calc-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 12px;
+            margin-bottom: 16px;
+        }
+
+        .calc-field label {
+            display: block;
+            font-size: 0.7rem;
+            font-weight: 600;
+            color: var(--gray-500);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 4px;
+        }
+
+        .calc-field input {
+            width: 100%;
+            padding: 10px 12px;
+            border: 1.5px solid var(--gray-300);
+            border-radius: var(--radius-sm);
+            font-family: 'Inter', sans-serif;
+            font-size: 0.85rem;
+        }
+
+        .calc-result {
+            text-align: center;
+            padding: 16px;
+            background: var(--navy);
+            border-radius: var(--radius-md);
+            color: var(--white-pure);
+        }
+
+        .calc-result .amount {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--gold);
+        }
+
+        .calc-result .label {
+            font-size: 0.75rem;
+            color: rgba(255,255,255,0.6);
+        }
+
+        @media (max-width: 768px) {
+            .property-modal-header { height: 220px; }
+            .property-modal-features { grid-template-columns: repeat(2, 1fr); }
+            .calc-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- PAGE LOADER -->
+    <div class="page-loader" id="pageLoader">
+        <div class="loader-logo">Immobilier sur Cour</div>
+        <div class="loader-bar">
+            <div class="loader-bar-inner"></div>
+        </div>
+    </div>
+
+    <!-- NAVIGATION -->
+    <nav class="nav" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <div class="nav-logo-icon">IC</div>
+                <div class="nav-logo-text">
+                    <span class="nav-logo-name">Immobilier sur Cour</span>
+                    <span class="nav-logo-tagline">L'Excellence Immobilière</span>
+                </div>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#biens">Nos Biens</a></li>
+                <li><a href="#estimation">Estimation</a></li>
+                <li><a href="#avis">Avis Clients</a></li>
+                <li><a href="#blog">Blog</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-cta">
+                <a href="tel:+33622031872" class="nav-phone">
+                    <i class="fas fa-phone"></i>
+                    <span>06 22 03 18 72</span>
+                </a>
+                <a href="#contact" class="btn btn-primary btn-sm">Nous Contacter</a>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- MOBILE MENU -->
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="#accueil" onclick="closeMobile()">Accueil</a>
+        <a href="#biens" onclick="closeMobile()">Nos Biens</a>
+        <a href="#estimation" onclick="closeMobile()">Estimation</a>
+        <a href="#avis" onclick="closeMobile()">Avis Clients</a>
+        <a href="#blog" onclick="closeMobile()">Blog</a>
+        <a href="#contact" onclick="closeMobile()">Contact</a>
+        <a href="tel:+33622031872" style="color: var(--gold);">
+            <i class="fas fa-phone"></i> 06 22 03 18 72
+        </a>
+    </div>
+
+    <!-- HERO -->
+    <section class="hero" id="accueil">
+        <div class="hero-bg">
+            <img src="https://image.qwenlm.ai/public_source/13c831ff-43e4-409a-b058-3d68fd48e56d/12acff9d1-100d-4431-ae57-73574e07b8cc.png" alt="Villa de luxe moderne" loading="eager">
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-particles" id="particles"></div>
+        <div class="hero-content">
+            <div class="hero-badge">
+                <div class="hero-badge-dot"></div>
+                <span>Agence Premium à Saint-Étienne</span>
+            </div>
+            <h1 class="hero-title">
+                Votre <span class="gold">Projet Immobilier</span><br>
+                Mérite l'Excellence
+            </h1>
+            <p class="hero-description">
+                Chez Immobilier sur Cour, nous transformons vos ambitions immobilières en réalité. 
+                Accompagnement personnalisé, expertise du marché et service d'exception.
+            </p>
+            <div class="hero-actions">
+                <a href="#biens" class="btn btn-primary btn-lg">
+                    <i class="fas fa-search"></i> Découvrir nos biens
+                </a>
+                <a href="#estimation" class="btn btn-secondary btn-lg">
+                    <i class="fas fa-calculator"></i> Estimer mon bien
+                </a>
+            </div>
+            <div class="hero-stats">
+                <div class="hero-stat">
+                    <div class="hero-stat-number"><span class="counter" data-target="350">0</span>+</div>
+                    <div class="hero-stat-label">Biens vendus</div>
+                </div>
+                <div class="hero-stat">
+                    <div class="hero-stat-number"><span class="counter" data-target="98">0</span>%</div>
+                    <div class="hero-stat-label">Clients satisfaits</div>
+                </div>
+                <div class="hero-stat">
+                    <div class="hero-stat-number"><span class="counter" data-target="15">0</span></div>
+                    <div class="hero-stat-label">Ans d'expérience</div>
+                </div>
+                <div class="hero-stat">
+                    <div class="hero-stat-number"><span class="counter" data-target="21">0</span> jours</div>
+                    <div class="hero-stat-label">Délai moyen de vente</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEARCH -->
+    <div class="search-section">
+        <div class="search-container reveal">
+            <div class="search-tabs">
+                <button class="search-tab active" onclick="switchTab(this, 'vente')">Achat</button>
+                <button class="search-tab" onclick="switchTab(this, 'location')">Location</button>
+                <button class="search-tab" onclick="switchTab(this, 'neuf')">Neuf</button>
+            </div>
+            <div class="search-grid">
+                <div class="search-field">
+                    <label>Type de bien</label>
+                    <select>
+                        <option>Tous les types</option>
+                        <option>Appartement</option>
+                        <option>Maison</option>
+                        <option>Villa</option>
+                        <option>Penthouse</option>
+                        <option>Terrain</option>
+                        <option>Local commercial</option>
+                    </select>
+                </div>
+                <div class="search-field">
+                    <label>Localisation</label>
+                    <select>
+                        <option>Saint-Étienne et alentours</option>
+                        <option>Saint-Étienne Centre</option>
+                        <option>Montreynaud</option>
+                        <option>Beaubrun / Tarentaize</option>
+                        <option>Le Portail-Rouge</option>
+                        <option>La Métare</option>
+                        <option>Saint-Victor-sur-Loire</option>
+                        <option>Andrézieux-Bouthéon</option>
+                    </select>
+                </div>
+                <div class="search-field">
+                    <label>Budget max</label>
+                    <select>
+                        <option>Sans limite</option>
+                        <option>100 000 €</option>
+                        <option>200 000 €</option>
+                        <option>300 000 €</option>
+                        <option>500 000 €</option>
+                        <option>750 000 €</option>
+                        <option>1 000 000 €</option>
+                    </select>
+                </div>
+                <div class="search-field">
+                    <label>Nombre de pièces</label>
+                    <select>
+                        <option>Toutes</option>
+                        <option>1 pièce</option>
+                        <option>2 pièces</option>
+                        <option>3 pièces</option>
+                        <option>4 pièces</option>
+                        <option>5+ pièces</option>
+                    </select>
+                </div>
+                <button class="search-btn" onclick="performSearch()">
+                    <i class="fas fa-search"></i> Rechercher
+                </button>
+            </div>
+            <div class="search-advanced">
+                <a href="#"><i class="fas fa-sliders-h"></i> Recherche avancée</a>
+                <a href="#"><i class="fas fa-map-marker-alt"></i> Rechercher sur la carte</a>
+                <a href="#"><i class="fas fa-fire"></i> Biens populaires</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- MARQUEE -->
+    <div class="marquee-section">
+        <div class="marquee-track">
+            <div class="marquee-item"><span class="dot"></span><span>Appartement T3 — Montreynaud</span></div>
+            <div class="marquee-item"><span class="dot"></span><span>Maison 5 pièces — La Métare</span></div>
+            <div class="marquee-item"><span class="dot"></span><span>Penthouse — Centre-ville</span></div>
+            <div class="marquee-item"><span class="dot"></span><span>Villa contemporaine — Andrézieux</span></div>
+            <div class="marquee-item"><span class="dot"></span><span>Loft rénové — Tarentaize</span></div>
+            <div class="marquee-item"><span class="dot"></span><span>Appartement T4 — Beaubrun</span></div>
+            <div class="marquee-item"><span class="dot"></span><span>Maison de ville — Saint-Victor</span></div>
+            <div class="marquee-item"><span class="dot"></span><span>Appartement T3 — Montreynaud</span></div>
+            <div class="marquee-item"><span class="dot"></span><span>Maison 5 pièces — La Métare</span></div>
+            <div class="marquee-item"><span class="dot"></span><span>Penthouse — Centre-ville</span></div>
+            <div class="marquee-item"><span class="dot"></span><span>Villa contemporaine — Andrézieux</span></div>
+            <div class="marquee-item"><span class="dot"></span><span>Loft rénové — Tarentaize</span></div>
+            <div class="marquee-item"><span class="dot"></span><span>Appartement T4 — Beaubrun</span></div>
+            <div class="marquee-item"><span class="dot"></span><span>Maison de ville — Saint-Victor</span></div>
+        </div>
+    </div>
+
+    <!-- FEATURED PROPERTIES -->
+    <section class="featured" id="biens">
+        <div class="featured-header">
+            <div>
+                <div class="section-label reveal">Notre Sélection</div>
+                <h2 class="section-title reveal reveal-delay-1">Biens à la Une</h2>
+                <p class="section-subtitle reveal reveal-delay-2">Découvrez notre sélection exclusive de biens d'exception à Saint-Étienne et sa région.</p>
+            </div>
+            <div class="property-filters reveal reveal-delay-3">
+                <button class="filter-btn active" onclick="filterProperties(this, 'all')">Tous</button>
+                <button class="filter-btn" onclick="filterProperties(this, 'appartement')">Appartements</button>
+                <button class="filter-btn" onclick="filterProperties(this, 'maison')">Maisons</button>
+                <button class="filter-btn" onclick="filterProperties(this, 'villa')">Villas</button>
+            </div>
+        </div>
+        <div class="properties-grid">
+            <!-- Property 1 -->
+            <div class="property-card reveal" data-type="appartement">
+                <div class="property-card-image">
+                    <img src="https://image.qwenlm.ai/public_source/13c831ff-43e4-409a-b058-3d68fd48e56d/15b5b0dc0-0399-4280-b709-c566e3dc47be.png" alt="Appartement premium centre-ville" loading="lazy">
+                    <span class="property-badge badge-premium">Premium</span>
+                    <button class="property-favorite" onclick="toggleFavorite(this)" aria-label="Ajouter aux favoris">
+                        <i class="far fa-heart"></i>
+                    </button>
+                    <div class="property-image-overlay"></div>
+                </div>
+                <div class="property-card-body">
+                    <div class="property-price">285 000 €</div>
+                    <div class="property-price-note">Honoraires charge vendeur</div>
+                    <h3 class="property-title">Appartement T4 Lumineux — Centre-Ville</h3>
+                    <div class="property-location">
+                        <i class="fas fa-map-marker-alt"></i>
+                        Saint-Étienne Centre, 42000
+                    </div>
+                    <div class="property-features">
+                        <div class="property-feature">
+                            <i class="fas fa-ruler-combined"></i>
+                            <span>85 m²</span>
+                        </div>
+                        <div class="property-feature">
+                            <i class="fas fa-door-open"></i>
+                            <span>4 pièces</span>
+                        </div>
+                        <div class="property-feature">
+                            <i class="fas fa-bed"></i>
+                            <span>3 chambres</span>
+                        </div>
+                        <div class="property-feature">
+                            <i class="fas fa-bath"></i>
+                            <span>2 SdB</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="property-card-footer">
+                    <div class="property-dpe">
+                        <span class="dpe-badge dpe-c">C</span>
+                        <span class="dpe-badge dpe-e" style="margin-left: 2px;">E</span>
+                    </div>
+                    <a href="#" class="property-visit-btn" onclick="openPropertyModal(0); return false;">
+                        Voir le bien <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Property 2 -->
+            <div class="property-card reveal reveal-delay-1" data-type="maison">
+                <div class="property-card-image">
+                    <img src="https://image.qwenlm.ai/public_source/13c831ff-43e4-409a-b058-3d68fd48e56d/1e4cca361-e46c-468c-b91b-dc2f57c98bc5.png" alt="Maison de charme" loading="lazy">
+                    <span class="property-badge badge-new">Nouveau</span>
+                    <button class="property-favorite" onclick="toggleFavorite(this)" aria-label="Ajouter aux favoris">
+                        <i class="far fa-heart"></i>
+                    </button>
+                    <div class="property-image-overlay"></div>
+                </div>
+                <div class="property-card-body">
+                    <div class="property-price">420 000 €</div>
+                    <div class="property-price-note">Honoraires charge vendeur</div>
+                    <h3 class="property-title">Maison de Charme Rénovée — Montreynaud</h3>
+                    <div class="property-location">
+                        <i class="fas fa-map-marker-alt"></i>
+                        Montreynaud, Saint-Étienne
+                    </div>
+                    <div class="property-features">
+                        <div class="property-feature">
+                            <i class="fas fa-ruler-combined"></i>
+                            <span>145 m²</span>
+                        </div>
+                        <div class="property-feature">
+                            <i class="fas fa-door-open"></i>
+                            <span>6 pièces</span>
+                        </div>
+                        <div class="property-feature">
+                            <i class="fas fa-bed"></i>
+                            <span>4 chambres</span>
+                        </div>
+                        <div class="property-feature">
+                            <i class="fas fa-tree"></i>
+                            <span>Jardin 300 m²</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="property-card-footer">
+                    <div class="property-dpe">
+                        <span class="dpe-badge dpe-b">B</span>
+                        <span class="dpe-badge dpe-c" style="margin-left: 2px;">C</span>
+                    </div>
+                    <a href="#" class="property-visit-btn" onclick="openPropertyModal(1); return false;">
+                        Voir le bien <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Property 3 -->
+            <div class="property-card reveal reveal-delay-2" data-type="villa">
+                <div class="property-card-image">
+                    <img src="https://image.qwenlm.ai/public_source/13c831ff-43e4-409a-b058-3d68fd48e56d/16b1bf6f1-5d32-446f-aabf-8fc9f300f695.png" alt="Villa contemporaine avec piscine" loading="lazy">
+                    <span class="property-badge badge-sale">Exclusif</span>
+                    <button class="property-favorite" onclick="toggleFavorite(this)" aria-label="Ajouter aux favoris">
+                        <i class="far fa-heart"></i>
+                    </button>
+                    <div class="property-image-overlay"></div>
+                </div>
+                <div class="property-card-body">
+                    <div class="property-price">650 000 €</div>
+                    <div class="property-price-note">Honoraires charge vendeur</div>
+                    <h3 class="property-title">Villa Contemporaine avec Piscine — Andrézieux</h3>
+                    <div class="property-location">
+                        <i class="fas fa-map-marker-alt"></i>
+                        Andrézieux-Bouthéon, 42160
+                    </div>
+                    <div class="property-features">
+                        <div class="property-feature">
+                            <i class="fas fa-ruler-combined"></i>
+                            <span>210 m²</span>
+                        </div>
+                        <div class="property-feature">
+                            <i class="fas fa-door-open"></i>
+                            <span>8 pièces</span>
+                        </div>
+                        <div class="property-feature">
+                            <i class="fas fa-bed"></i>
+                            <span>5 chambres</span>
+                        </div>
+                        <div class="property-feature">
+                            <i class="fas fa-swimming-pool"></i>
+                            <span>Piscine</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="property-card-footer">
+                    <div class="property-dpe">
+                        <span class="dpe-badge dpe-a">A</span>
+                        <span class="dpe-badge dpe-b" style="margin-left: 2px;">B</span>
+                    </div>
+                    <a href="#" class="property-visit-btn" onclick="openPropertyModal(2); return false;">
+                        Voir le bien <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Property 4 -->
+            <div class="property-card reveal" data-type="appartement">
+                <div class="property-card-image">
+                    <img src="https://image.qwenlm.ai/public_source/13c831ff-43e4-409a-b058-3d68fd48e56d/163900aee-29fd-494f-8573-71cb1f66ce46.png" alt="Penthouse avec terrasse" loading="lazy">
+                    <span class="property-badge badge-premium">Premium</span>
+                    <button class="property-favorite" onclick="toggleFavorite(this)" aria-label="Ajouter aux favoris">
+                        <i class="far fa-heart"></i>
+                    </button>
+                    <div class="property-image-overlay"></div>
+                </div>
+                <div class="property-card-body">
+                    <div class="property-price">395 000 €</div>
+                    <div class="property-price-note">Honoraires charge vendeur</div>
+                    <h3 class="property-title">Penthouse avec Terrasse Panoramique</h3>
+                    <div class="property-location">
+                        <i class="fas fa-map-marker-alt"></i>
+                        Le Portail-Rouge, Saint-Étienne
+                    </div>
+                    <div class="property-features">
+                        <div class="property-feature">
+                            <i class="fas fa-ruler-combined"></i>
+                            <span>110 m²</span>
+                        </div>
+                        <div class="property-feature">
+                            <i class="fas fa-door-open"></i>
+                            <span>5 pièces</span>
+                        </div>
+                        <div class="property-feature">
+                            <i class="fas fa-bed"></i>
+                            <span>3 chambres</span>
+                        </div>
+                        <div class="property-feature">
+                            <i class="fas fa-sun"></i>
+                            <span>Terrasse 40 m²</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="property-card-footer">
+                    <div class="property-dpe">
+                        <span class="dpe-badge dpe-c">C</span>
+                        <span class="dpe-badge dpe-d" style="margin-left: 2px;">D</span>
+                    </div>
+                    <a href="#" class="property-visit-btn" onclick="openPropertyModal(3); return false;">
+                        Voir le bien <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Property 5 -->
+            <div class="property-card reveal reveal-delay-1" data-type="maison">
+                <div class="property-card-image">
+                    <img src="https://image.qwenlm.ai/public_source/13c831ff-43e4-409a-b058-3d68fd48e56d/1810f25e3-d5c6-416d-bb40-89d7db5830cc.png" alt="Maison de ville rénovée" loading="lazy">
+                    <span class="property-badge badge-new">Nouveau</span>
+                    <button class="property-favorite" onclick="toggleFavorite(this)" aria-label="Ajouter aux favoris">
+                        <i class="far fa-heart"></i>
+                    </button>
+                    <div class="property-image-overlay"></div>
+                </div>
+                <div class="property-card-body">
+                    <div class="property-price">340 000 €</div>
+                    <div class="property-price-note">Honoraires charge vendeur</div>
+                    <h3 class="property-title">Maison de Ville Entièrement Rénovée</h3>
+                    <div class="property-location">
+                        <i class="fas fa-map-marker-alt"></i>
+                        Beaubrun, Saint-Étienne
+                    </div>
+                    <div class="property-features">
+                        <div class="property-feature">
+                            <i class="fas fa-ruler-combined"></i>
+                            <span>120 m²</span>
+                        </div>
+                        <div class="property-feature">
+                            <i class="fas fa-door-open"></i>
+                            <span>5 pièces</span>
+                        </div>
+                        <div class="property-feature">
+                            <i class="fas fa-bed"></i>
+                            <span>3 chambres</span>
+                        </div>
+                        <div class="property-feature">
+                            <i class="fas fa-car"></i>
+                            <span>Garage</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="property-card-footer">
+                    <div class="property-dpe">
+                        <span class="dpe-badge dpe-c">C</span>
+                        <span class="dpe-badge dpe-c" style="margin-left: 2px;">C</span>
+                    </div>
+                    <a href="#" class="property-visit-btn" onclick="openPropertyModal(4); return false;">
+                        Voir le bien <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Property 6 -->
+            <div class="property-card reveal reveal-delay-2" data-type="villa">
+                <div class="property-card-image">
+                    <img src="https://image.qwenlm.ai/public_source/13c831ff-43e4-409a-b058-3d68fd48e56d/1f7a5b527-af58-4e7b-8030-88d49b002979.png" alt="Propriété d'exception" loading="lazy">
+                    <span class="property-badge badge-sale">Exclusif</span>
+                    <button class="property-favorite" onclick="toggleFavorite(this)" aria-label="Ajouter aux favoris">
+                        <i class="far fa-heart"></i>
+                    </button>
+                    <div class="property-image-overlay"></div>
+                </div>
+                <div class="property-card-body">
+                    <div class="property-price">580 000 €</div>
+                    <div class="property-price-note">Honoraires charge vendeur</div>
+                    <h3 class="property-title">Propriété d'Exception — Saint-Victor-sur-Loire</h3>
+                    <div class="property-location">
+                        <i class="fas fa-map-marker-alt"></i>
+                        Saint-Victor-sur-Loire, 42690
+                    </div>
+                    <div class="property-features">
+                        <div class="property-feature">
+                            <i class="fas fa-ruler-combined"></i>
+                            <span>190 m²</span>
+                        </div>
+                        <div class="property-feature">
+                            <i class="fas fa-door-open"></i>
+                            <span>7 pièces</span>
+                        </div>
+                        <div class="property-feature">
+                            <i class="fas fa-bed"></i>
+                            <span>4 chambres</span>
+                        </div>
+                        <div class="property-feature">
+                            <i class="fas fa-tree"></i>
+                            <span>Parc 1500 m²</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="property-card-footer">
+                    <div class="property-dpe">
+                        <span class="dpe-badge dpe-b">B</span>
+                        <span class="dpe-badge dpe-b" style="margin-left: 2px;">B</span>
+                    </div>
+                    <a href="#" class="property-visit-btn" onclick="openPropertyModal(5); return false;">
+                        Voir le bien <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div style="text-align: center; margin-top: 60px;" class="reveal">
+            <a href="#" class="btn btn-outline btn-lg">
+                Voir tous les biens <i class="fas fa-arrow-right" style="margin-left: 8px;"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about" id="about">
+        <div class="about-container">
+            <div class="about-content">
+                <div class="section-label reveal">Notre Agence</div>
+                <h2 class="section-title reveal reveal-delay-1">Plus qu'une agence,<br>un <span style="color: var(--gold);">partenaire de confiance</span></h2>
+                <p class="about-message reveal reveal-delay-2">
+                    Chez Immobilier sur Cour, chaque projet immobilier mérite une attention unique.
+                    Plus qu'une agence, nous sommes un partenaire de confiance dédié à la réussite de vos ambitions immobilières.
+                    Grâce à une équipe expérimentée, réactive et profondément engagée, nous offrons à nos clients un accompagnement personnalisé fondé sur l'écoute, la transparence et l'excellence du service.
+                    Que vous souhaitiez vendre, acheter ou investir, nous mettons notre expertise et notre connaissance du marché à votre service pour vous garantir une expérience sereine, efficace et pleinement réussie.
+                    Professionnalisme, engagement et intégrité sont les fondations de notre réputation et de la relation de confiance que nous bâtissons chaque jour avec nos clients.
+                </p>
+                <div class="about-values reveal reveal-delay-3">
+                    <div class="about-value">
+                        <div class="about-value-icon"><i class="fas fa-handshake"></i></div>
+                        <h4>Professionnalisme</h4>
+                        <p>Excellence du service</p>
+                    </div>
+                    <div class="about-value">
+                        <div class="about-value-icon"><i class="fas fa-heart"></i></div>
+                        <h4>Engagement</h4>
+                        <p>Détermination totale</p>
+                    </div>
+                    <div class="about-value">
+                        <div class="about-value-icon"><i class="fas fa-shield-alt"></i></div>
+                        <h4>Intégrité</h4>
+                        <p>Transparence absolue</p>
+                    </div>
+                </div>
+            </div>
+            <div class="about-image reveal reveal-delay-2">
+                <div class="about-image-main">
+                    <img src="https://image.qwenlm.ai/public_source/13c831ff-43e4-409a-b058-3d68fd48e56d/11c681e33-8e42-4674-a2e8-cfa23dd6303d.png" alt="Équipe Immobilier sur Cour" loading="lazy">
+                </div>
+                <div class="about-image-float">
+                    <div class="about-image-float-number">15+</div>
+                    <div class="about-image-float-text">Années d'expertise</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="services" id="services">
+        <div class="services-container">
+            <div class="section-label reveal">Nos Services</div>
+            <h2 class="section-title reveal reveal-delay-1">Un Accompagnement <span class="gradient-text">Sur Mesure</span></h2>
+            <p class="section-subtitle reveal reveal-delay-2" style="margin: 0 auto;">Des services complets pour répondre à tous vos besoins immobiliers avec excellence et professionnalisme.</p>
+            <div class="services-grid">
+                <div class="service-card reveal">
+                    <div class="service-icon"><i class="fas fa-home"></i></div>
+                    <h3>Vente de Biens</h3>
+                    <p>Estimation précise, mise en valeur optimale et stratégie commerciale adaptée pour vendre votre bien au meilleur prix.</p>
+                </div>
+                <div class="service-card reveal reveal-delay-1">
+                    <div class="service-icon"><i class="fas fa-search-location"></i></div>
+                    <h3>Recherche sur Mesure</h3>
+                    <p>Un accompagnement personnalisé pour trouver le bien qui correspond exactement à vos critères et votre budget.</p>
+                </div>
+                <div class="service-card reveal reveal-delay-2">
+                    <div class="service-icon"><i class="fas fa-chart-line"></i></div>
+                    <h3>Investissement</h3>
+                    <p>Conseils stratégiques pour optimiser votre investissement immobilier et maximiser votre rentabilité locative.</p>
+                </div>
+                <div class="service-card reveal reveal-delay-3">
+                    <div class="service-icon"><i class="fas fa-file-signature"></i></div>
+                    <h3>Conseil Juridique</h3>
+                    <p>Accompagnement juridique complet pour sécuriser vos transactions et respecter toutes les réglementations en vigueur.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ESTIMATION AI -->
+    <section class="estimation" id="estimation">
+        <div class="estimation-container">
+            <div class="section-label reveal" style="justify-content: center;">Estimation IA</div>
+            <h2 class="section-title reveal reveal-delay-1" style="text-align: center;">Estimez Votre Bien <span class="gradient-text">Gratuitement</span></h2>
+            <p class="section-subtitle reveal reveal-delay-2" style="margin: 0 auto;">Notre algorithme d'intelligence artificielle analyse le marché local pour vous fournir une estimation fiable en quelques clics.</p>
+            <div class="estimation-widget reveal reveal-delay-3">
+                <div class="estimation-steps">
+                    <div class="estimation-step active" id="stepIndicator1">
+                        <div class="estimation-step-number">1</div>
+                    </div>
+                    <div class="estimation-step-line"></div>
+                    <div class="estimation-step" id="stepIndicator2">
+                        <div class="estimation-step-number">2</div>
+                    </div>
+                    <div class="estimation-step-line"></div>
+                    <div class="estimation-step" id="stepIndicator3">
+                        <div class="estimation-step-number">3</div>
+                    </div>
+                </div>
+
+                <!-- Step 1 -->
+                <div class="estimation-form active" id="estStep1">
+                    <h3>Informations sur votre bien</h3>
+                    <div class="estimation-grid">
+                        <div class="estimation-field">
+                            <label>Type de bien</label>
+                            <select id="estType">
+                                <option>Appartement</option>
+                                <option>Maison</option>
+                                <option>Villa</option>
+                                <option>Terrain</option>
+                            </select>
+                        </div>
+                        <div class="estimation-field">
+                            <label>Nombre de pièces</label>
+                            <select id="estRooms">
+                                <option>1 pièce</option>
+                                <option>2 pièces</option>
+                                <option>3 pièces</option>
+                                <option>4 pièces</option>
+                                <option>5+ pièces</option>
+                            </select>
+                        </div>
+                        <div class="estimation-field">
+                            <label>Surface (m²)</label>
+                            <input type="number" id="estSurface" placeholder="Ex: 80" min="10" max="1000">
+                        </div>
+                        <div class="estimation-field">
+                            <label>Année de construction</label>
+                            <input type="number" id="estYear" placeholder="Ex: 1990" min="1800" max="2026">
+                        </div>
+                    </div>
+                    <div class="estimation-actions">
+                        <div></div>
+                        <button class="btn btn-primary" onclick="nextEstStep(2)">
+                            Suivant <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="estimation-form" id="estStep2">
+                    <h3>Localisation et état</h3>
+                    <div class="estimation-grid">
+                        <div class="estimation-field">
+                            <label>Quartier / Ville</label>
+                            <select id="estLocation">
+                                <option>Saint-Étienne Centre</option>
+                                <option>Montreynaud</option>
+                                <option>Beaubrun / Tarentaize</option>
+                                <option>Le Portail-Rouge</option>
+                                <option>La Métare</option>
+                                <option>Saint-Victor-sur-Loire</option>
+                                <option>Andrézieux-Bouthéon</option>
+                                <option>Autre</option>
+                            </select>
+                        </div>
+                        <div class="estimation-field">
+                            <label>État du bien</label>
+                            <select id="estCondition">
+                                <option>Neuf / Récent</option>
+                                <option>Bon état</option>
+                                <option>À rénover</option>
+                                <option>Travaux importants</option>
+                            </select>
+                        </div>
+                        <div class="estimation-field">
+                            <label>Étage (si appartement)</label>
+                            <select id="estFloor">
+                                <option>Rez-de-chaussée</option>
+                                <option>1er étage</option>
+                                <option>2ème étage</option>
+                                <option>3ème étage et plus</option>
+                                <option>Dernier étage</option>
+                                <option>Non concerné</option>
+                            </select>
+                        </div>
+                        <div class="estimation-field">
+                            <label>Parking / Garage</label>
+                            <select id="estParking">
+                                <option>Aucun</option>
+                                <option>1 place</option>
+                                <option>2 places</option>
+                                <option>Garage</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="estimation-actions">
+                        <button class="btn btn-outline" onclick="prevEstStep(1)">
+                            <i class="fas fa-arrow-left"></i> Précédent
+                        </button>
+                        <button class="btn btn-primary" onclick="nextEstStep(3)">
+                            Suivant <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="estimation-form" id="estStep3">
+                    <h3>Vos coordonnées</h3>
+                    <div class="estimation-grid">
+                        <div class="estimation-field">
+                            <label>Nom complet</label>
+                            <input type="text" id="estName" placeholder="Votre nom">
+                        </div>
+                        <div class="estimation-field">
+                            <label>Téléphone</label>
+                            <input type="tel" id="estPhone" placeholder="06 XX XX XX XX">
+                        </div>
+                    </div>
+                    <div class="estimation-field" style="margin-bottom: 24px;">
+                        <label>Email</label>
+                        <input type="email" id="estEmail" placeholder="votre@email.com" style="max-width: 50%; width: 100%;">
+                    </div>
+                    <div class="estimation-field" style="margin-bottom: 24px;">
+                        <label class="consent">
+                            <input type="checkbox" id="estConsent">
+                            J'accepte que mes données soient traitées conformément à la politique de confidentialité de l'agence.
+                        </label>
+                    </div>
+                    <div class="estimation-actions">
+                        <button class="btn btn-outline" onclick="prevEstStep(2)">
+                            <i class="fas fa-arrow-left"></i> Précédent
+                        </button>
+                        <button class="btn btn-primary" onclick="calculateEstimation()">
+                            <i class="fas fa-calculator"></i> Obtenir mon estimation
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Result -->
+                <div class="estimation-result" id="estResult">
+                    <div class="estimation-result-icon">
+                        <i class="fas fa-check"></i>
+                    </div>
+                    <h3>Estimation Terminée !</h3>
+                    <div class="estimation-result-price" id="estPrice">—</div>
+                    <p>Basée sur l'analyse de notre intelligence artificielle et du marché local actuel.</p>
+                    <p style="font-size: 0.8rem; color: var(--gray-500);">Nos experts vous contacteront sous 24h pour affiner cette estimation.</p>
+                    <div style="margin-top: 24px; display: flex; gap: 12px; justify-content: center; flex-wrap: wrap;">
+                        <button class="btn btn-primary" onclick="resetEstimation()">
+                            <i class="fas fa-redo"></i> Nouvelle estimation
+                        </button>
+                        <a href="tel:+33622031872" class="btn btn-dark">
+                            <i class="fas fa-phone"></i> Nous appeler
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonials" id="avis">
+        <div class="testimonials-container">
+            <div class="testimonials-header">
+                <div>
+                    <div class="section-label reveal">Avis Clients</div>
+                    <h2 class="section-title reveal reveal-delay-1">Ce Que Disent <span class="gradient-text">Nos Clients</span></h2>
+                </div>
+                <div class="testimonials-rating reveal reveal-delay-2">
+                    <div class="testimonials-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <span class="testimonials-rating-text"><strong>4.8/5</strong> — 127 avis Google</span>
+                </div>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card reveal">
+                    <div class="testimonial-quote">"</div>
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">Un accompagnement exceptionnel du début à la fin. L'équipe a su comprendre exactement ce que nous recherchions et nous a trouvé l'appartement idéal en moins de 3 semaines.</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">ML</div>
+                        <div class="testimonial-author-info">
+                            <h4>Marie Laurent</h4>
+                            <p>Acheteuse — Saint-Étienne Centre</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card reveal reveal-delay-1">
+                    <div class="testimonial-quote">"</div>
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">Professionnalisme remarquable. Notre maison a été vendue en 18 jours au prix souhaité. La qualité des photos et la stratégie de mise en marché étaient impeccables.</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">PD</div>
+                        <div class="testimonial-author-info">
+                            <h4>Philippe Durand</h4>
+                            <p>Vendeur — Montreynaud</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card reveal reveal-delay-2">
+                    <div class="testimonial-quote">"</div>
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <p class="testimonial-text">Investisseur depuis 5 ans, je travaille exclusivement avec Immobilier sur Cour. Leur connaissance du marché stéphanois est incomparable et les résultats sont toujours au rendez-vous.</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">SB</div>
+                        <div class="testimonial-author-info">
+                            <h4>Sophie Bertrand</h4>
+                            <p>Investisseuse — Andrézieux</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: 48px;" class="reveal">
+                <button class="btn btn-gold-outline" onclick="openReviewModal()">
+                    <i class="fas fa-star"></i> Laisser un avis
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- BLOG -->
+    <section class="blog" id="blog">
+        <div class="blog-container">
+            <div style="text-align: center;">
+                <div class="section-label reveal" style="justify-content: center;">Notre Blog</div>
+                <h2 class="section-title reveal reveal-delay-1">Conseils & <span class="gradient-text">Actualités</span></h2>
+                <p class="section-subtitle reveal reveal-delay-2" style="margin: 0 auto;">Restez informé des tendances du marché immobilier et de nos conseils d'experts pour optimiser vos projets.</p>
+            </div>
+            <div class="blog-grid">
+                <div class="blog-card reveal">
+                    <div class="blog-card-image">
+                        <img src="https://image.qwenlm.ai/public_source/13c831ff-43e4-409a-b058-3d68fd48e56d/12acff9d1-100d-4431-ae57-73574e07b8cc.png" alt="Guide investissement immobilier" loading="lazy">
+                    </div>
+                    <div class="blog-card-body">
+                        <span class="blog-card-category">Investissement</span>
+                        <h3 class="blog-card-title">Guide Complet : Investir dans l'Immobilier à Saint-Étienne en 2026</h3>
+                        <p class="blog-card-excerpt">Découvrez les quartiers les plus porteurs, les rendements locatifs attendus et les dispositifs fiscaux avantageux pour investir à Saint-Étienne.</p>
+                        <div class="blog-card-meta">
+                            <span class="blog-card-date">15 Mai 2026</span>
+                            <a href="#" class="blog-card-link">Lire l'article <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="blog-card reveal reveal-delay-1">
+                    <div class="blog-card-image">
+                        <img src="https://image.qwenlm.ai/public_source/13c831ff-43e4-409a-b058-3d68fd48e56d/1810f25e3-d5c6-416d-bb40-89d7db5830cc.png" alt="Prêt immobilier" loading="lazy">
+                    </div>
+                    <div class="blog-card-body">
+                        <span class="blog-card-category">Prêt Immobilier</span>
+                        <h3 class="blog-card-title">Taux Immobiliers 2026 : Faut-il Acheter Maintenant ou Attendre ?</h3>
+                        <p class="blog-card-excerpt">Analyse détaillée de l'évolution des taux d'intérêt et conseils stratégiques pour optimiser votre financement immobilier cette année.</p>
+                        <div class="blog-card-meta">
+                            <span class="blog-card-date">8 Mai 2026</span>
+                            <a href="#" class="blog-card-link">Lire l'article <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="blog-card reveal">
+                    <div class="blog-card-image">
+                        <img src="https://image.qwenlm.ai/public_source/13c831ff-43e4-409a-b058-3d68fd48e56d/15b5b0dc0-0399-4280-b709-c566e3dc47be.png" alt="DPE et réglementation" loading="lazy">
+                    </div>
+                    <div class="blog-card-body">
+                        <span class="blog-card-category">Droit Immobilier</span>
+                        <h3 class="blog-card-title">DPE 2026 : Toutes les Nouvelles Réglementations à Connaître</h3>
+                        <p class="blog-card-excerpt">Les évolutions du Diagnostic de Performance Énergétique et leur impact sur la vente et la location de votre bien immobilier.</p>
+                        <div class="blog-card-meta">
+                            <span class="blog-card-date">1 Mai 2026</span>
+                            <a href="#" class="blog-card-link">Lire l'article <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="blog-card reveal reveal-delay-1">
+                    <div class="blog-card-image">
+                        <img src="https://image.qwenlm.ai/public_source/13c831ff-43e4-409a-b058-3d68fd48e56d/163900aee-29fd-494f-8573-71cb1f66ce46.png" alt="Mise en valeur du bien" loading="lazy">
+                    </div>
+                    <div class="blog-card-body">
+                        <span class="blog-card-category">Propriétaire</span>
+                        <h3 class="blog-card-title">Home Staging : 10 Astuces pour Valoriser Votre Bien Avant la Vente</h3>
+                        <p class="blog-card-excerpt">Conseils pratiques de nos experts pour préparer votre bien, le mettre en valeur et maximiser son prix de vente sur le marché.</p>
+                        <div class="blog-card-meta">
+                            <span class="blog-card-date">24 Avril 2026</span>
+                            <a href="#" class="blog-card-link">Lire l'article <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: 48px;" class="reveal">
+                <a href="#" class="btn btn-outline">
+                    Voir tous les articles <i class="fas fa-arrow-right" style="margin-left: 8px;"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section" id="contact">
+        <div class="cta-container">
+            <div class="section-label reveal" style="justify-content: center; color: var(--gold);">Contactez-nous</div>
+            <h2 class="reveal reveal-delay-1">Prêt à Concrétiser <br>Votre <span style="color: var(--gold);">Projet Immobilier</span> ?</h2>
+            <p class="reveal reveal-delay-2">Notre équipe d'experts est à votre disposition pour vous accompagner dans chaque étape de votre projet. Premier rendez-vous sans engagement.</p>
+            <div class="cta-buttons reveal reveal-delay-3">
+                <a href="tel:+33622031872" class="btn btn-primary btn-lg">
+                    <i class="fas fa-phone"></i> 06 22 03 18 72
+                </a>
+                <a href="https://wa.me/33622031872" target="_blank" class="btn btn-secondary btn-lg" style="border-color: #25D366; color: #25D366;">
+                    <i class="fab fa-whatsapp"></i> WhatsApp
+                </a>
+                <a href="#estimation" class="btn btn-secondary btn-lg">
+                    <i class="fas fa-calculator"></i> Estimation Gratuite
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <div class="footer-logo-icon">IC</div>
+                        <span class="footer-logo-text">Immobilier sur Cour</span>
+                    </div>
+                    <p>Votre partenaire de confiance pour tous vos projets immobiliers à Saint-Étienne et sa région. Expertise, transparence et excellence du service.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                    <div class="newsletter-form" style="margin-top: 24px;">
+                        <input type="email" placeholder="Votre email">
+                        <button>OK</button>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="#accueil">Accueil</a></li>
+                        <li><a href="#biens">Nos Biens</a></li>
+                        <li><a href="#estimation">Estimation</a></li>
+                        <li><a href="#avis">Avis Clients</a></li>
+                        <li><a href="#blog">Blog</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#">Vente de biens</a></li>
+                        <li><a href="#">Recherche sur mesure</a></li>
+                        <li><a href="#">Investissement locatif</a></li>
+                        <li><a href="#">Conseil juridique</a></li>
+                        <li><a href="#">Estimation en ligne</a></li>
+                        <li><a href="#">Visite virtuelle</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Contact</h4>
+                    <div class="footer-contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>19 Cr Fauriel<br>42100 Saint-Étienne, France</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fas fa-phone"></i>
+                        <a href="tel:+33622031872">+33 6 22 03 18 72</a>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <a href="mailto:contact@immobiliersurcour.fr">contact@immobiliersurcour.fr</a>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fas fa-clock"></i>
+                        <span>Lun-Ven : 9h-18h30<br>Sam : 9h-12h</span>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Immobilier sur Cour. Tous droits réservés.</p>
+                <div class="footer-legal">
+                    <a href="#">Mentions légales</a>
+                    <a href="#">Politique de confidentialité</a>
+                    <a href="#">CGU</a>
+                    <a href="#">Plan du site</a>
+                </div>
+            </div>
+            <div class="footer-siren">
+                SIREN : 000 000 000 00000 — Carte Professionnelle N° CPI 0000 0000 0000 — Garantie financière GALIAN — TVA FR00 000000000
+            </div>
+        </div>
+    </footer>
+
+    <!-- WHATSAPP BUTTON -->
+    <a href="https://wa.me/33622031872" target="_blank" class="whatsapp-btn" aria-label="Contactez-nous via WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+        <span class="whatsapp-tooltip">Contactez-nous instantanément</span>
+    </a>
+
+    <!-- BACK TO TOP -->
+    <button class="back-to-top" id="backToTop" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Retour en haut">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- COOKIE CONSENT -->
+    <div class="cookie-banner" id="cookieBanner">
+        <div class="cookie-content">
+            <div class="cookie-text">
+                <h4><i class="fas fa-cookie-bite" style="color: var(--gold); margin-right: 8px;"></i>Gestion des cookies</h4>
+                <p>Nous utilisons des cookies pour améliorer votre expérience, analyser le trafic et personnaliser le contenu. En poursuivant votre navigation, vous acceptez l'utilisation de cookies conformément à notre politique de confidentialité.</p>
+            </div>
+            <div class="cookie-actions">
+                <button class="cookie-btn cookie-decline" onclick="declineCookies()">Refuser</button>
+                <button class="cookie-btn cookie-accept" onclick="acceptCookies()">Accepter tout</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- REVIEW MODAL -->
+    <div class="modal-overlay" id="reviewModal">
+        <div class="modal">
+            <div class="modal-header">
+                <h2>Laisser un Avis</h2>
+                <button class="modal-close" onclick="closeReviewModal()"><i class="fas fa-times"></i></button>
+            </div>
+            <div class="modal-body">
+                <div class="rating-input">
+                    <input type="radio" name="rating" id="star5" value="5"><label for="star5"><i class="fas fa-star"></i></label>
+                    <input type="radio" name="rating" id="star4" value="4"><label for="star4"><i class="fas fa-star"></i></label>
+                    <input type="radio" name="rating" id="star3" value="3"><label for="star3"><i class="fas fa-star"></i></label>
+                    <input type="radio" name="rating" id="star2" value="2"><label for="star2"><i class="fas fa-star"></i></label>
+                    <input type="radio" name="rating" id="star1" value="1"><label for="star1"><i class="fas fa-star"></i></label>
+                </div>
+                <div class="modal-form-field">
+                    <label>Nom complet</label>
+                    <input type="text" placeholder="Votre nom et prénom">
+                </div>
+                <div class="modal-form-field">
+                    <label>Email</label>
+                    <input type="email" placeholder="votre@email.com">
+                </div>
+                <div class="modal-form-field">
+                    <label>Votre avis</label>
+                    <textarea placeholder="Partagez votre expérience avec Immobilier sur Cour..."></textarea>
+                </div>
+                <div class="modal-form-field">
+                    <label class="consent">
+                        <input type="checkbox">
+                        J'accepte que mon avis soit publié et que mes données soient traitées conformément à la politique de confidentialité de l'agence.
+                    </label>
+                </div>
+                <button class="btn btn-primary" style="width: 100%; margin-top: 16px;" onclick="submitReview()">
+                    <i class="fas fa-paper-plane"></i> Publier mon avis
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- PROPERTY MODAL -->
+    <div class="property-modal" id="propertyModal">
+        <div class="property-modal-content">
+            <div class="property-modal-header">
+                <img id="pmImage" src="" alt="Bien immobilier">
+                <button class="property-modal-close" onclick="closePropertyModal()"><i class="fas fa-times"></i></button>
+            </div>
+            <div class="property-modal-body">
+                <div class="property-modal-price" id="pmPrice"></div>
+                <h2 class="property-modal-title" id="pmTitle"></h2>
+                <div class="property-modal-location">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span id="pmLocation"></span>
+                </div>
+                <div class="property-modal-features" id="pmFeatures"></div>
+                <p class="property-modal-description" id="pmDescription"></p>
+                <div class="property-modal-actions">
+                    <a href="tel:+33622031872" class="btn btn-primary">
+                        <i class="fas fa-phone"></i> Appeler
+                    </a>
+                    <a href="https://wa.me/33622031872" target="_blank" class="btn btn-dark">
+                        <i class="fab fa-whatsapp"></i> WhatsApp
+                    </a>
+                    <button class="btn btn-outline">
+                        <i class="fas fa-calendar"></i> Prendre RDV
+                    </button>
+                </div>
+                <div class="monthly-calc">
+                    <h4><i class="fas fa-calculator" style="color: var(--gold); margin-right: 8px;"></i>Calculateur de mensualités</h4>
+                    <div class="calc-grid">
+                        <div class="calc-field">
+                            <label>Apport (€)</label>
+                            <input type="number" id="calcApport" value="50000" oninput="calcMonthly()">
+                        </div>
+                        <div class="calc-field">
+                            <label>Durée (ans)</label>
+                            <input type="number" id="calcDuree" value="20" oninput="calcMonthly()">
+                        </div>
+                        <div class="calc-field">
+                            <label>Taux (%)</label>
+                            <input type="number" id="calcTaux" value="3.5" step="0.1" oninput="calcMonthly()">
+                        </div>
+                    </div>
+                    <div class="calc-result">
+                        <div class="label">Mensualité estimée</div>
+                        <div class="amount" id="calcResult">—</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // ============ PAGE LOADER ============
+        window.addEventListener('load', function() {
+            setTimeout(function() {
+                document.getElementById('pageLoader').classList.add('hidden');
+            }, 1800);
+        });
+
+        // ============ NAVBAR SCROLL ============
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', function() {
+            if (window.scrollY > 80) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+
+            // Back to top
+            const btn = document.getElementById('backToTop');
+            if (window.scrollY > 600) {
+                btn.classList.add('visible');
+            } else {
+                btn.classList.remove('visible');
+            }
+        });
+
+        // ============ MOBILE MENU ============
+        const hamburger = document.getElementById('hamburger');
+        const mobileMenu = document.getElementById('mobileMenu');
+
+        hamburger.addEventListener('click', function() {
+            this.classList.toggle('active');
+            mobileMenu.classList.toggle('active');
+            document.body.style.overflow = mobileMenu.classList.contains('active') ? 'hidden' : '';
+        });
+
+        function closeMobile() {
+            hamburger.classList.remove('active');
+            mobileMenu.classList.remove('active');
+            document.body.style.overflow = '';
+        }
+
+        // ============ PARTICLES ============
+        const particlesContainer = document.getElementById('particles');
+        for (let i = 0; i < 30; i++) {
+            const particle = document.createElement('div');
+            particle.className = 'particle';
+            particle.style.left = Math.random() * 100 + '%';
+            particle.style.animationDelay = Math.random() * 8 + 's';
+            particle.style.animationDuration = (6 + Math.random() * 6) + 's';
+            particlesContainer.appendChild(particle);
+        }
+
+        // ============ COUNTER ANIMATION ============
+        const counters = document.querySelectorAll('.counter');
+        const counterObserver = new IntersectionObserver(function(entries) {
+            entries.forEach(function(entry) {
+                if (entry.isIntersecting) {
+                    const counter = entry.target;
+                    const target = parseInt(counter.getAttribute('data-target'));
+                    const duration = 2000;
+                    const step = target / (duration / 16);
+                    let current = 0;
+                    const timer = setInterval(function() {
+                        current += step;
+                        if (current >= target) {
+                            current = target;
+                            clearInterval(timer);
+                        }
+                        counter.textContent = Math.floor(current);
+                    }, 16);
+                    counterObserver.unobserve(counter);
+                }
+            });
+        }, { threshold: 0.5 });
+
+        counters.forEach(function(counter) {
+            counterObserver.observe(counter);
+        });
+
+        // ============ SCROLL REVEAL ============
+        const revealElements = document.querySelectorAll('.reveal');
+        const revealObserver = new IntersectionObserver(function(entries) {
+            entries.forEach(function(entry) {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    revealObserver.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+
+        revealElements.forEach(function(el) {
+            revealObserver.observe(el);
+        });
+
+        // ============ SEARCH TABS ============
+        function switchTab(el, type) {
+            document.querySelectorAll('.search-tab').forEach(function(t) { t.classList.remove('active'); });
+            el.classList.add('active');
+        }
+
+        function performSearch() {
+            alert('Recherche lancée ! Cette fonctionnalité serait connectée à la base de données dans la version production.');
+        }
+
+        // ============ PROPERTY FILTERS ============
+        function filterProperties(btn, type) {
+            document.querySelectorAll('.filter-btn').forEach(function(b) { b.classList.remove('active'); });
+            btn.classList.add('active');
+
+            const cards = document.querySelectorAll('.property-card');
+            cards.forEach(function(card) {
+                if (type === 'all' || card.getAttribute('data-type') === type) {
+                    card.style.display = '';
+                    card.style.animation = 'fadeInUp 0.5s ease forwards';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        }
+
+        // ============ FAVORITES ============
+        function toggleFavorite(btn) {
+            btn.classList.toggle('liked');
+            const icon = btn.querySelector('i');
+            if (btn.classList.contains('liked')) {
+                icon.className = 'fas fa-heart';
+            } else {
+                icon.className = 'far fa-heart';
+            }
+        }
+
+        // ============ ESTIMATION STEPS ============
+        let currentEstStep = 1;
+
+        function nextEstStep(step) {
+            document.getElementById('estStep' + currentEstStep).classList.remove('active');
+            document.getElementById('estStep' + step).classList.add('active');
+            document.getElementById('stepIndicator' + currentEstStep).classList.remove('active');
+            document.getElementById('stepIndicator' + currentEstStep).classList.add('completed');
+            document.getElementById('stepIndicator' + step).classList.add('active');
+            currentEstStep = step;
+        }
+
+        function prevEstStep(step) {
+            document.getElementById('estStep' + currentEstStep).classList.remove('active');
+            document.getElementById('estStep' + step).classList.add('active');
+            document.getElementById('stepIndicator' + currentEstStep).classList.remove('active');
+            document.getElementById('stepIndicator' + step).classList.remove('completed');
+            document.getElementById('stepIndicator' + step).classList.add('active');
+            currentEstStep = step;
+        }
+
+        function calculateEstimation() {
+            const surface = parseInt(document.getElementById('estSurface').value) || 70;
+            const basePricePerSqm = 2800;
+            const locationMultiplier = 1.1;
+            const estimatedPrice = Math.round(surface * basePricePerSqm * locationMultiplier / 1000) * 1000;
+
+            document.getElementById('estPrice').textContent = estimatedPrice.toLocaleString('fr-FR') + ' €';
+            document.getElementById('estStep3').classList.remove('active');
+            document.getElementById('estResult').classList.add('active');
+            document.getElementById('stepIndicator3').classList.remove('active');
+            document.getElementById('stepIndicator3').classList.add('completed');
+        }
+
+        function resetEstimation() {
+            currentEstStep = 1;
+            document.getElementById('estResult').classList.remove('active');
+            document.getElementById('estStep1').classList.add('active');
+            document.getElementById('estStep2').classList.remove('active');
+            document.getElementById('estStep3').classList.remove('active');
+            document.getElementById('stepIndicator1').classList.add('active');
+            document.getElementById('stepIndicator1').classList.remove('completed');
+            document.getElementById('stepIndicator2').classList.remove('active', 'completed');
+            document.getElementById('stepIndicator3').classList.remove('active', 'completed');
+        }
+
+        // ============ REVIEWS MODAL ============
+        function openReviewModal() {
+            document.getElementById('reviewModal').classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeReviewModal() {
+            document.getElementById('reviewModal').classList.remove('active');
+            document.body.style.overflow = '';
+        }
+
+        function submitReview() {
+            alert('Merci pour votre avis ! Il sera publié après modération.');
+            closeReviewModal();
+        }
+
+        document.getElementById('reviewModal').addEventListener('click', function(e) {
+            if (e.target === this) closeReviewModal();
+        });
+
+        // ============ PROPERTY MODAL ============
+        const propertyData = [
+            {
+                image: 'https://image.qwenlm.ai/public_source/13c831ff-43e4-409a-b058-3d68fd48e56d/15b5b0dc0-0399-4280-b709-c566e3dc47be.png',
+                price: '285 000 €',
+                title: 'Appartement T4 Lumineux — Centre-Ville',
+                location: 'Saint-Étienne Centre, 42000',
+                features: [
+                    { icon: 'fas fa-ruler-combined', value: '85 m²', label: 'Surface' },
+                    { icon: 'fas fa-door-open', value: '4', label: 'Pièces' },
+                    { icon: 'fas fa-bed', value: '3', label: 'Chambres' },
+                    { icon: 'fas fa-bath', value: '2', label: 'SdB' }
+                ],
+                description: 'Magnifique appartement T4 de 85 m² situé au cœur de Saint-Étienne. Entièrement rénové avec des matériaux de qualité, il offre de beaux volumes lumineux, un salon-séjour traversant, une cuisine équipée moderne et trois chambres spacieuses. Idéal pour une famille ou un investissement locatif.',
+                priceNum: 285000
+            },
+            {
+                image: 'https://image.qwenlm.ai/public_source/13c831ff-43e4-409a-b058-3d68fd48e56d/1e4cca361-e46c-468c-b91b-dc2f57c98bc5.png',
+                price: '420 000 €',
+                title: 'Maison de Charme Rénovée — Montreynaud',
+                location: 'Montreynaud, Saint-Étienne',
+                features: [
+                    { icon: 'fas fa-ruler-combined', value: '145 m²', label: 'Surface' },
+                    { icon: 'fas fa-door-open', value: '6', label: 'Pièces' },
+                    { icon: 'fas fa-bed', value: '4', label: 'Chambres' },
+                    { icon: 'fas fa-tree', value: '300 m²', label: 'Jardin' }
+                ],
+                description: 'Superbe maison de charme entièrement rénovée dans le quartier prisé de Montreynaud. Cette propriété offre 145 m² habitables avec un jardin arboré de 300 m². Matériaux nobles, parquet massif, cheminée en pierre et cuisine d\'été. Un véritable coup de cœur.',
+                priceNum: 420000
+            },
+            {
+                image: 'https://image.qwenlm.ai/public_source/13c831ff-43e4-409a-b058-3d68fd48e56d/16b1bf6f1-5d32-446f-aabf-8fc9f300f695.png',
+                price: '650 000 €',
+                title: 'Villa Contemporaine avec Piscine — Andrézieux',
+                location: 'Andrézieux-Bouthéon, 42160',
+                features: [
+                    { icon: 'fas fa-ruler-combined', value: '210 m²', label: 'Surface' },
+                    { icon: 'fas fa-door-open', value: '8', label: 'Pièces' },
+                    { icon: 'fas fa-bed', value: '5', label: 'Chambres' },
+                    { icon: 'fas fa-swimming-pool', value: 'Piscine', label: 'Extérieur' }
+                ],
+                description: 'Villa contemporaine d\'exception de 210 m² avec piscine chauffée. Architecture moderne aux lignes épurées, baies vitrées panoramiques, domotique intégrée. Séjour cathédrale de 60 m², suite parentale avec dressing et salle de bain spa. Terrain paysager de 800 m².',
+                priceNum: 650000
+            },
+            {
+                image: 'https://image.qwenlm.ai/public_source/13c831ff-43e4-409a-b058-3d68fd48e56d/163900aee-29fd-494f-8573-71cb1f66ce46.png',
+                price: '395 000 €',
+                title: 'Penthouse avec Terrasse Panoramique',
+                location: 'Le Portail-Rouge, Saint-Étienne',
+                features: [
+                    { icon: 'fas fa-ruler-combined', value: '110 m²', label: 'Surface' },
+                    { icon: 'fas fa-door-open', value: '5', label: 'Pièces' },
+                    { icon: 'fas fa-bed', value: '3', label: 'Chambres' },
+                    { icon: 'fas fa-sun', value: '40 m²', label: 'Terrasse' }
+                ],
+                description: 'Penthouse d\'exception au dernier étage avec terrasse panoramique de 40 m² offrant une vue imprenable sur Saint-Étienne. Finitions haut de gamme, climatisation réversible, cave et double parking. Un bien rare sur le marché.',
+                priceNum: 395000
+            },
+            {
+                image: 'https://image.qwenlm.ai/public_source/13c831ff-43e4-409a-b058-3d68fd48e56d/1810f25e3-d5c6-416d-bb40-89d7db5830cc.png',
+                price: '340 000 €',
+                title: 'Maison de Ville Entièrement Rénovée',
+                location: 'Beaubrun, Saint-Étienne',
+                features: [
+                    { icon: 'fas fa-ruler-combined', value: '120 m²', label: 'Surface' },
+                    { icon: 'fas fa-door-open', value: '5', label: 'Pièces' },
+                    { icon: 'fas fa-bed', value: '3', label: 'Chambres' },
+                    { icon: 'fas fa-car', value: 'Garage', label: 'Parking' }
+                ],
+                description: 'Maison de ville entièrement rénovée dans le quartier de Beaubrun. Rénovation complète avec matériaux de qualité : isolation thermique, menuiseries aluminium, pompe à chaleur. Cuisine ouverte sur séjour lumineux, 3 chambres à l\'étage, garage et petit jardin.',
+                priceNum: 340000
+            },
+            {
+                image: 'https://image.qwenlm.ai/public_source/13c831ff-43e4-409a-b058-3d68fd48e56d/1f7a5b527-af58-4e7b-8030-88d49b002979.png',
+                price: '580 000 €',
+                title: 'Propriété d\'Exception — Saint-Victor-sur-Loire',
+                location: 'Saint-Victor-sur-Loire, 42690',
+                features: [
+                    { icon: 'fas fa-ruler-combined', value: '190 m²', label: 'Surface' },
+                    { icon: 'fas fa-door-open', value: '7', label: 'Pièces' },
+                    { icon: 'fas fa-bed', value: '4', label: 'Chambres' },
+                    { icon: 'fas fa-tree', value: '1500 m²', label: 'Parc' }
+                ],
+                description: 'Propriété d\'exception au cœur de Saint-Victor-sur-Loire avec parc arboré de 1500 m². Maison de caractère rénovée avec goût, conservant ses éléments architecturaux d\'origine. Grand salon avec cheminée, véranda, dépendances. Cadre de vie exceptionnel proche de la Loire.',
+                priceNum: 580000
+            }
+        ];
+
+        function openPropertyModal(index) {
+            const data = propertyData[index];
+            document.getElementById('pmImage').src = data.image;
+            document.getElementById('pmImage').alt = data.title;
+            document.getElementById('pmPrice').textContent = data.price;
+            document.getElementById('pmTitle').textContent = data.title;
+            document.getElementById('pmLocation').textContent = data.location;
+
+            const featuresContainer = document.getElementById('pmFeatures');
+            featuresContainer.innerHTML = '';
+            data.features.forEach(function(f) {
+                featuresContainer.innerHTML += '<div class="property-modal-feature"><i class="' + f.icon + '"></i><div class="value">' + f.value + '</div><div class="label">' + f.label + '</div></div>';
+            });
+
+            document.getElementById('pmDescription').textContent = data.description;
+
+            document.getElementById('calcApport').value = Math.round(data.priceNum * 0.15);
+            calcMonthly();
+
+            document.getElementById('propertyModal').classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closePropertyModal() {
+            document.getElementById('propertyModal').classList.remove('active');
+            document.body.style.overflow = '';
+        }
+
+        document.getElementById('propertyModal').addEventListener('click', function(e) {
+            if (e.target === this) closePropertyModal();
+        });
+
+        function calcMonthly() {
+            const price = propertyData[0].priceNum;
+            const apport = parseInt(document.getElementById('calcApport').value) || 0;
+            const duree = parseInt(document.getElementById('calcDuree').value) || 20;
+            const taux = parseFloat(document.getElementById('calcTaux').value) || 3.5;
+
+            const capital = price - apport;
+            const tauxMensuel = taux / 100 / 12;
+            const nbMois = duree * 12;
+
+            if (capital <= 0 || tauxMensuel <= 0) {
+                document.getElementById('calcResult').textContent = '0 €/mois';
+                return;
+            }
+
+            const monthly = capital * tauxMensuel / (1 - Math.pow(1 + tauxMensuel, -nbMois));
+            document.getElementById('calcResult').textContent = Math.round(monthly).toLocaleString('fr-FR') + ' €/mois';
+        }
+
+        // ============ COOKIE CONSENT ============
+        function acceptCookies() {
+            document.getElementById('cookieBanner').classList.remove('active');
+            localStorage.setItem('cookiesAccepted', 'true');
+        }
+
+        function declineCookies() {
+            document.getElementById('cookieBanner').classList.remove('active');
+            localStorage.setItem('cookiesAccepted', 'declined');
+        }
+
+        if (!localStorage.getItem('cookiesAccepted')) {
+            setTimeout(function() {
+                document.getElementById('cookieBanner').classList.add('active');
+            }, 2500);
+        }
+
+        // ============ SMOOTH SCROLL ============
+        document.querySelectorAll('a[href^="#"]').forEach(function(anchor) {
+            anchor.addEventListener('click', function(e) {
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                const target = document.querySelector(targetId);
+                if (target) {
+                    e.preventDefault();
+                    const offset = 80;
+                    const top = target.getBoundingClientRect().top + window.pageYOffset - offset;
+                    window.scrollTo({ top: top, behavior: 'smooth' });
+                }
+            });
+        });
+
+        // ============ KEYBOARD ESCAPE ============
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') {
+                closeReviewModal();
+                closePropertyModal();
+                closeMobile();
+            }
+        });
+
+        // ============ LAZY LOADING IMAGES ============
+        if ('IntersectionObserver' in window) {
+            const imgObserver = new IntersectionObserver(function(entries) {
+                entries.forEach(function(entry) {
+                    if (entry.isIntersecting) {
+                        const img = entry.target;
+                        if (img.dataset.src) {
+                            img.src = img.dataset.src;
+                            img.removeAttribute('data-src');
+                        }
+                        imgObserver.unobserve(img);
+                    }
+                });
+            });
+
+            document.querySelectorAll('img[data-src]').forEach(function(img) {
+                imgObserver.observe(img);
+            });
+        }
+    </script>
+</body>
+</html>
+
